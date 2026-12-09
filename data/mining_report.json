@@ -1,0 +1,193 @@
+{
+ "generated_at": "2026-12-06 17:03:49",
+ "totals": {
+  "raw_posts": 1016,
+  "creators": 362,
+  "library": 881,
+  "total_ms": 691.1
+ },
+ "stages": [
+  {
+   "name": "prefilter",
+   "input": 1016,
+   "output": 947,
+   "dropped": 69,
+   "ms": 0.1,
+   "rule": "duration>=6s & views>=500"
+  },
+  {
+   "name": "dedup",
+   "input": 947,
+   "output": 910,
+   "dropped": 37,
+   "ms": 295.4,
+   "groups": 37,
+   "method": "simhash64 + 4-band LSH, hamming<=3"
+  },
+  {
+   "name": "perception",
+   "input": 910,
+   "output": 910,
+   "dropped": 0,
+   "ms": 0.0,
+   "impl": "precomputed"
+  },
+  {
+   "name": "extraction",
+   "input": 910,
+   "output": 910,
+   "dropped": 0,
+   "ms": 322.0,
+   "impl": "rules",
+   "llm_sample": 0
+  },
+  {
+   "name": "brand_safety_fast",
+   "input": 910,
+   "output": 905,
+   "dropped": 5,
+   "ms": 8.4,
+   "blocked_high": 5,
+   "flagged_medium": 59
+  },
+  {
+   "name": "ad_scoring",
+   "input": 905,
+   "output": 905,
+   "dropped": 0,
+   "ms": 5.6
+  },
+  {
+   "name": "value_gate",
+   "input": 905,
+   "output": 881,
+   "dropped": 24,
+   "ms": 0.1,
+   "rule": "ad_score>=35.0 & product recognized"
+  }
+ ],
+ "extraction_accuracy": {
+  "product": {
+   "accuracy": 1.0
+  },
+  "format": {
+   "accuracy": 0.878
+  },
+  "hook": {
+   "accuracy": 1.0
+  },
+  "product_visible": {
+   "precision": 1.0,
+   "recall": 0.81,
+   "f1": 0.895,
+   "support": 632
+  },
+  "has_cta": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 386
+  },
+  "sponsored": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 70
+  }
+ },
+ "llm_vs_rules": null,
+ "safety_eval": {
+  "fast_text_only": {
+   "precision": 1.0,
+   "recall": 0.397,
+   "f1": 0.568,
+   "support": 174
+  },
+  "deep_multimodal": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "support": 174
+  }
+ },
+ "dedup_eval": {
+  "precision": 0.973,
+  "recall": 1.0,
+  "f1": 0.986,
+  "support": 36
+ },
+ "distributions": {
+  "category": {
+   "beauty": 110,
+   "fashion": 95,
+   "fitness": 98,
+   "tech": 125,
+   "food": 101,
+   "pets": 103,
+   "home": 95,
+   "outdoor": 84,
+   "gaming": 70
+  },
+  "format": {
+   "tutorial": 85,
+   "skit": 69,
+   "unboxing": 111,
+   "comparison": 72,
+   "review": 162,
+   "asmr": 51,
+   "": 101,
+   "vlog": 44,
+   "haul": 40,
+   "recipe": 28,
+   "before_after": 73,
+   "grwm": 45
+  },
+  "hook": {
+   "problem_solution": 137,
+   "trend_audio": 135,
+   "visual_reveal": 131,
+   "listicle": 135,
+   "pov": 100,
+   "question": 109,
+   "bold_claim": 134
+  },
+  "region": {
+   "ID": 47,
+   "PH": 60,
+   "MX": 27,
+   "JP": 70,
+   "AU": 48,
+   "BR": 57,
+   "US": 198,
+   "SG": 19,
+   "UK": 97,
+   "VN": 57,
+   "CA": 29,
+   "MY": 47,
+   "FR": 54,
+   "TH": 39,
+   "DE": 32
+  },
+  "safety_tier": {
+   "none": 819,
+   "medium": 58,
+   "low": 4
+  },
+  "tier": {
+   "nano": 104,
+   "mid": 250,
+   "micro": 286,
+   "mega": 122,
+   "macro": 119
+  },
+  "ad_score_hist": {
+   "70": 167,
+   "60": 245,
+   "30": 34,
+   "50": 234,
+   "80": 39,
+   "40": 160,
+   "90": 2
+  }
+ }
+}

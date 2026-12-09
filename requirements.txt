@@ -1,0 +1,5 @@
+fastapi>=0.115
+uvicorn>=0.30
+numpy>=1.26
+anthropic>=1.0      # 仅接入 Claude 时需要；Mock 模式不会调用
+pytest>=8

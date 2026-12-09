@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/traces/
+data/cache/
+data/memory/
+reports/eval_*.json
+.env
+
+# 本地文件，不公开
+.claude/
+docs/INTERVIEW_GUIDE.md

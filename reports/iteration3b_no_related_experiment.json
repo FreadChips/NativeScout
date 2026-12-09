@@ -1,0 +1,2209 @@
+{
+ "generated_at": "2026-12-06 17:16:34",
+ "llm": {
+  "provider": "mock",
+  "model": "mock-policy-v1"
+ },
+ "n_queries": 28,
+ "n_clarify": 2,
+ "library_size": 881,
+ "variants": [
+  {
+   "variant": "full",
+   "config": {
+    "name": "full",
+    "use_intent": true,
+    "use_planner": true,
+    "use_critic": true,
+    "use_rerank": true,
+    "use_skills": true,
+    "use_memory": true,
+    "retrieval_mode": "hybrid",
+    "max_react_steps": 10,
+    "max_critic_rounds": 2,
+    "search_top_k": 20,
+    "context_budget_tokens": 24000,
+    "tool_timeout_s": 8.0,
+    "parallel_tools": true
+   },
+   "summary": {
+    "precision@k": 0.9567,
+    "recall@k": 0.818,
+    "ndcg@k": 0.9055,
+    "mrr": 1.0,
+    "violation_rate": 0.0,
+    "creator_diversity": 0.9381,
+    "success": 0.9615,
+    "clarify_accuracy": 1.0,
+    "avg_llm_calls": 10.07,
+    "avg_tool_calls": 7.46,
+    "avg_react_steps": 6.36,
+    "avg_critic_rounds": 1.79,
+    "avg_input_tokens": 41371,
+    "avg_output_tokens": 1104,
+    "tokens_estimated": true,
+    "latency_p50_ms": 72.0,
+    "latency_p95_ms": 113.0,
+    "errors": 0,
+    "wall_s": 0.53,
+    "violation_types": {}
+   },
+   "per_query": [
+    {
+     "id": "q01",
+     "query": "帮我找美国达人的护肤精华开箱或测评视频，产品露出要明显",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 72.5,
+      "llm_calls": 8,
+      "tool_calls": 7,
+      "tool_errors": 0,
+      "react_steps": 5,
+      "critic_rounds": 1,
+      "usage": {
+       "input_tokens": 25156,
+       "output_tokens": 845,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 12,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000622",
+      "v000618",
+      "v000619",
+      "v000624",
+      "v000630",
+      "v000623",
+      "v000468",
+      "v000777"
+     ],
+     "brief": {
+      "category": "beauty",
+      "product": "serum",
+      "formats": [
+       "unboxing",
+       "review"
+      ],
+      "regions": [
+       "US"
+      ],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": true,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "zh"
+     },
+     "critic_rounds": 1,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 0.75,
+      "ndcg@k": 0.8785561140726359,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      1,
+      2
+     ],
+     "violations": {},
+     "relevant_available": 9
+    },
+    {
+     "id": "q02",
+     "query": "Authentic camping tent setup tutorials from US or UK outdoor creators with 50k-500k followers",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 116.0,
+      "llm_calls": 16,
+      "tool_calls": 12,
+      "tool_errors": 0,
+      "react_steps": 11,
+      "critic_rounds": 3,
+      "usage": {
+       "input_tokens": 67546,
+       "output_tokens": 1418,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 10,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000636",
+      "v000634",
+      "v000635",
+      "v000646"
+     ],
+     "brief": {
+      "category": "outdoor",
+      "product": "camping_tent",
+      "formats": [
+       "tutorial"
+      ],
+      "regions": [
+       "US",
+       "UK"
+      ],
+      "min_followers": 50000,
+      "max_followers": 500000,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": true,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "en"
+     },
+     "critic_rounds": 3,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 0.5,
+      "recall@k": 0.42857142857142855,
+      "ndcg@k": 0.6076395047445725,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 0.75,
+      "success": 0.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "violations": {},
+     "relevant_available": 7
+    },
+    {
+     "id": "q03",
+     "query": "东南亚市场的弹力带健身教程，适合投放",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 31.4,
+      "llm_calls": 10,
+      "tool_calls": 7,
+      "tool_errors": 0,
+      "react_steps": 6,
+      "critic_rounds": 2,
+      "usage": {
+       "input_tokens": 38513,
+       "output_tokens": 1188,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 15,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000652",
+      "v000650",
+      "v000648",
+      "v000654",
+      "v000005",
+      "v000655",
+      "v000661",
+      "v000116"
+     ],
+     "brief": {
+      "category": "fitness",
+      "product": "resistance_bands",
+      "formats": [
+       "tutorial"
+      ],
+      "regions": [
+       "SG",
+       "PH",
+       "MY",
+       "ID",
+       "TH",
+       "VN"
+      ],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "zh"
+     },
+     "critic_rounds": 2,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 0.875,
+      "ndcg@k": 0.9437905104960762,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+     ],
+     "violations": {},
+     "relevant_available": 9
+    },
+    {
+     "id": "q04",
+     "query": "无线耳机的对比测评，粉丝10万以上的科技达人",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 64.6,
+      "llm_calls": 12,
+      "tool_calls": 9,
+      "tool_errors": 0,
+      "react_steps": 8,
+      "critic_rounds": 2,
+      "usage": {
+       "input_tokens": 54545,
+       "output_tokens": 1287,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 20,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000663",
+      "v000455",
+      "v000606",
+      "v000053",
+      "v000676",
+      "v000669",
+      "v000187",
+      "v000220"
+     ],
+     "brief": {
+      "category": "tech",
+      "product": "wireless_earbuds",
+      "formats": [
+       "comparison"
+      ],
+      "regions": [],
+      "min_followers": 100000,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "zh"
+     },
+     "critic_rounds": 2,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 0.5,
+      "ndcg@k": 0.721617551404913,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 0.875,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2
+     ],
+     "violations": {},
+     "relevant_available": 10
+    },
+    {
+     "id": "q05",
+     "query": "猫玩具的搞笑短剧内容",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 72.0,
+      "llm_calls": 11,
+      "tool_calls": 8,
+      "tool_errors": 0,
+      "react_steps": 7,
+      "critic_rounds": 2,
+      "usage": {
+       "input_tokens": 47721,
+       "output_tokens": 1216,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 22,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000685",
+      "v000679",
+      "v000682",
+      "v000678",
+      "v000680",
+      "v000612",
+      "v000581",
+      "v000458"
+     ],
+     "brief": {
+      "category": "pets",
+      "product": "cat_toy",
+      "formats": [
+       "skit"
+      ],
+      "regions": [],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "zh"
+     },
+     "critic_rounds": 2,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 0.875,
+      "ndcg@k": 0.9437905104960762,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+     ],
+     "violations": {},
+     "relevant_available": 10
+    },
+    {
+     "id": "q06",
+     "query": "air fryer recipe videos for the UK market",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 99.0,
+      "llm_calls": 14,
+      "tool_calls": 10,
+      "tool_errors": 0,
+      "react_steps": 9,
+      "critic_rounds": 3,
+      "usage": {
+       "input_tokens": 57952,
+       "output_tokens": 1328,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 11,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000696",
+      "v000698",
+      "v000699",
+      "v000697",
+      "v000705"
+     ],
+     "brief": {
+      "category": "food",
+      "product": "air_fryer",
+      "formats": [
+       "recipe"
+      ],
+      "regions": [
+       "UK"
+      ],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "en"
+     },
+     "critic_rounds": 3,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 0.625,
+      "recall@k": 0.5,
+      "ndcg@k": 0.6805568221058581,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 0.6,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "violations": {},
+     "relevant_available": 8
+    },
+    {
+     "id": "q07",
+     "query": "GRWM makeup videos featuring foundation, must be brand safe, no medical claims",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 62.9,
+      "llm_calls": 8,
+      "tool_calls": 6,
+      "tool_errors": 0,
+      "react_steps": 5,
+      "critic_rounds": 1,
+      "usage": {
+       "input_tokens": 26205,
+       "output_tokens": 804,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 23,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000713",
+      "v000712",
+      "v000709",
+      "v000099",
+      "v000711",
+      "v000708",
+      "v000479",
+      "v000710"
+     ],
+     "brief": {
+      "category": "beauty",
+      "product": "foundation",
+      "formats": [
+       "grwm"
+      ],
+      "regions": [],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "en"
+     },
+     "critic_rounds": 1,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 0.875,
+      "ndcg@k": 0.9437905104960762,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+     ],
+     "violations": {},
+     "relevant_available": 9
+    },
+    {
+     "id": "q08",
+     "query": "扫地机器人前后对比效果的视频",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 49.6,
+      "llm_calls": 6,
+      "tool_calls": 4,
+      "tool_errors": 0,
+      "react_steps": 3,
+      "critic_rounds": 1,
+      "usage": {
+       "input_tokens": 16946,
+       "output_tokens": 708,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 24,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000722",
+      "v000894",
+      "v000728",
+      "v000285",
+      "v000723",
+      "v000725",
+      "v000727",
+      "v000256"
+     ],
+     "brief": {
+      "category": "home",
+      "product": "robot_vacuum",
+      "formats": [
+       "before_after"
+      ],
+      "regions": [],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "zh"
+     },
+     "critic_rounds": 1,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 0.875,
+      "ndcg@k": 0.9468036409583679,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "violations": {},
+     "relevant_available": 13
+    },
+    {
+     "id": "q09",
+     "query": "找一些日本的机械键盘ASMR视频",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 47.3,
+      "llm_calls": 10,
+      "tool_calls": 7,
+      "tool_errors": 0,
+      "react_steps": 6,
+      "critic_rounds": 2,
+      "usage": {
+       "input_tokens": 36600,
+       "output_tokens": 1166,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 13,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000739",
+      "v000736",
+      "v000742",
+      "v000738",
+      "v000735",
+      "v000740",
+      "v000737",
+      "v000741"
+     ],
+     "brief": {
+      "category": "tech",
+      "product": "mechanical_keyboard",
+      "formats": [
+       "asmr"
+      ],
+      "regions": [
+       "JP"
+      ],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "zh"
+     },
+     "critic_rounds": 2,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 1.0,
+      "ndcg@k": 1.0,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "violations": {},
+     "relevant_available": 8
+    },
+    {
+     "id": "q10",
+     "query": "sneaker haul or unboxing from mid-tier fashion creators under 300k followers",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 72.0,
+      "llm_calls": 12,
+      "tool_calls": 10,
+      "tool_errors": 0,
+      "react_steps": 8,
+      "critic_rounds": 2,
+      "usage": {
+       "input_tokens": 62098,
+       "output_tokens": 1348,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 20,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000752",
+      "v000751",
+      "v000756",
+      "v000754",
+      "v000757",
+      "v000750",
+      "v000374",
+      "v000763"
+     ],
+     "brief": {
+      "category": "fashion",
+      "product": "sneakers",
+      "formats": [
+       "haul",
+       "unboxing"
+      ],
+      "regions": [],
+      "min_followers": 50000,
+      "max_followers": 300000,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "en"
+     },
+     "critic_rounds": 2,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 0.75,
+      "ndcg@k": 0.8905941514544441,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1
+     ],
+     "violations": {},
+     "relevant_available": 13
+    },
+    {
+     "id": "q11",
+     "query": "防晒霜的真实测评，欧美地区",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 54.4,
+      "llm_calls": 9,
+      "tool_calls": 8,
+      "tool_errors": 0,
+      "react_steps": 6,
+      "critic_rounds": 1,
+      "usage": {
+       "input_tokens": 30651,
+       "output_tokens": 882,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 13,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000767",
+      "v000768",
+      "v000765",
+      "v000770",
+      "v000769",
+      "v000772",
+      "v000766",
+      "v000778"
+     ],
+     "brief": {
+      "category": "beauty",
+      "product": "sunscreen",
+      "formats": [
+       "review"
+      ],
+      "regions": [
+       "US",
+       "UK",
+       "CA",
+       "DE",
+       "FR"
+      ],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": true,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "zh"
+     },
+     "critic_rounds": 1,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 0.875,
+      "ndcg@k": 0.9468036409583679,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "violations": {},
+     "relevant_available": 8
+    },
+    {
+     "id": "q12",
+     "query": "狗粮测评，要有明确的购买引导",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 71.5,
+      "llm_calls": 11,
+      "tool_calls": 8,
+      "tool_errors": 0,
+      "react_steps": 7,
+      "critic_rounds": 2,
+      "usage": {
+       "input_tokens": 46893,
+       "output_tokens": 1228,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 18,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000782",
+      "v000783",
+      "v000787",
+      "v000488",
+      "v000781",
+      "v000785",
+      "v000780",
+      "v000786"
+     ],
+     "brief": {
+      "category": "pets",
+      "product": "dog_food",
+      "formats": [
+       "review"
+      ],
+      "regions": [],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": true,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "zh"
+     },
+     "critic_rounds": 2,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 1.0,
+      "ndcg@k": 1.0,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "violations": {},
+     "relevant_available": 9
+    },
+    {
+     "id": "q13",
+     "query": "protein powder before and after transformation videos",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 55.5,
+      "llm_calls": 8,
+      "tool_calls": 6,
+      "tool_errors": 0,
+      "react_steps": 5,
+      "critic_rounds": 1,
+      "usage": {
+       "input_tokens": 26652,
+       "output_tokens": 834,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 24,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000796",
+      "v000441",
+      "v000380",
+      "v000507",
+      "v000801",
+      "v000800",
+      "v000795",
+      "v000794"
+     ],
+     "brief": {
+      "category": "fitness",
+      "product": "protein_powder",
+      "formats": [
+       "before_after"
+      ],
+      "regions": [],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "en"
+     },
+     "critic_rounds": 1,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 1.0,
+      "ndcg@k": 1.0,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "violations": {},
+     "relevant_available": 13
+    },
+    {
+     "id": "q14",
+     "query": "露营徒步背包的开箱，澳洲达人",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 113.0,
+      "llm_calls": 14,
+      "tool_calls": 10,
+      "tool_errors": 0,
+      "react_steps": 9,
+      "critic_rounds": 3,
+      "usage": {
+       "input_tokens": 57916,
+       "output_tokens": 1436,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 10,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000809",
+      "v000813",
+      "v000815",
+      "v000812",
+      "v000814",
+      "v000811"
+     ],
+     "brief": {
+      "category": "outdoor",
+      "product": "hiking_backpack",
+      "formats": [
+       "unboxing"
+      ],
+      "regions": [
+       "AU"
+      ],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "zh"
+     },
+     "critic_rounds": 3,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 0.75,
+      "recall@k": 0.8571428571428571,
+      "ndcg@k": 0.8828559492394488,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 0.6666666666666666,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "violations": {},
+     "relevant_available": 7
+    },
+    {
+     "id": "q15",
+     "query": "coffee review videos from Southeast Asia",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 61.3,
+      "llm_calls": 10,
+      "tool_calls": 7,
+      "tool_errors": 0,
+      "react_steps": 6,
+      "critic_rounds": 2,
+      "usage": {
+       "input_tokens": 36263,
+       "output_tokens": 1157,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 14,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000830",
+      "v000827",
+      "v000409",
+      "v000823",
+      "v000828",
+      "v000826",
+      "v000824",
+      "v000836"
+     ],
+     "brief": {
+      "category": "food",
+      "product": "coffee",
+      "formats": [
+       "review"
+      ],
+      "regions": [
+       "SG",
+       "PH",
+       "MY",
+       "ID",
+       "TH",
+       "VN"
+      ],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "en"
+     },
+     "critic_rounds": 2,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 0.875,
+      "ndcg@k": 0.9468036409583679,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "violations": {},
+     "relevant_available": 8
+    },
+    {
+     "id": "q16",
+     "query": "智能手表的使用教程，美国或加拿大",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 65.8,
+      "llm_calls": 11,
+      "tool_calls": 8,
+      "tool_errors": 0,
+      "react_steps": 7,
+      "critic_rounds": 2,
+      "usage": {
+       "input_tokens": 47700,
+       "output_tokens": 1217,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 19,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000447",
+      "v000843",
+      "v000839",
+      "v000845",
+      "v000842",
+      "v000841",
+      "v000384",
+      "v000152"
+     ],
+     "brief": {
+      "category": "tech",
+      "product": "smartwatch",
+      "formats": [
+       "tutorial"
+      ],
+      "regions": [
+       "US",
+       "CA"
+      ],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "zh"
+     },
+     "critic_rounds": 2,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 0.75,
+      "ndcg@k": 0.8905941514544441,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1
+     ],
+     "violations": {},
+     "relevant_available": 9
+    },
+    {
+     "id": "q17",
+     "query": "yoga mat reviews by small creators under 50k followers",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 95.9,
+      "llm_calls": 15,
+      "tool_calls": 11,
+      "tool_errors": 0,
+      "react_steps": 10,
+      "critic_rounds": 3,
+      "usage": {
+       "input_tokens": 71343,
+       "output_tokens": 1700,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 17,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000855",
+      "v000854",
+      "v000860",
+      "v000859",
+      "v000856",
+      "v000866",
+      "v000442",
+      "v000101"
+     ],
+     "brief": {
+      "category": "fitness",
+      "product": "yoga_mat",
+      "formats": [
+       "review"
+      ],
+      "regions": [],
+      "min_followers": 0,
+      "max_followers": 50000,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "en"
+     },
+     "critic_rounds": 3,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 0.625,
+      "ndcg@k": 0.8305274790195324,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 0.875,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "violations": {},
+     "relevant_available": 8
+    },
+    {
+     "id": "q18",
+     "query": "口红 GRWM 内容，面向巴西或墨西哥",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 75.1,
+      "llm_calls": 8,
+      "tool_calls": 6,
+      "tool_errors": 0,
+      "react_steps": 5,
+      "critic_rounds": 1,
+      "usage": {
+       "input_tokens": 22869,
+       "output_tokens": 786,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 13,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000871",
+      "v000868",
+      "v000872",
+      "v000875",
+      "v000870",
+      "v000869",
+      "v000531",
+      "v000243"
+     ],
+     "brief": {
+      "category": "beauty",
+      "product": "lipstick",
+      "formats": [
+       "grwm"
+      ],
+      "regions": [
+       "BR",
+       "MX"
+      ],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "zh"
+     },
+     "critic_rounds": 1,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 0.8571428571428571,
+      "ndcg@k": 0.9406323686640794,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1
+     ],
+     "violations": {},
+     "relevant_available": 7
+    },
+    {
+     "id": "q19",
+     "query": "LED strip lights room transformation videos",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 75.2,
+      "llm_calls": 11,
+      "tool_calls": 8,
+      "tool_errors": 0,
+      "react_steps": 7,
+      "critic_rounds": 2,
+      "usage": {
+       "input_tokens": 49907,
+       "output_tokens": 1244,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 21,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000884",
+      "v000059",
+      "v000888",
+      "v000886",
+      "v000887",
+      "v000608",
+      "v000122",
+      "v000889"
+     ],
+     "brief": {
+      "category": "home",
+      "product": "led_strip_lights",
+      "formats": [
+       "before_after"
+      ],
+      "regions": [],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "en"
+     },
+     "critic_rounds": 2,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 0.875,
+      "ndcg@k": 0.9437905104960762,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+     ],
+     "violations": {},
+     "relevant_available": 10
+    },
+    {
+     "id": "q20",
+     "query": "游戏耳机开箱，粉丝50万以上的头部达人",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 77.5,
+      "llm_calls": 12,
+      "tool_calls": 9,
+      "tool_errors": 0,
+      "react_steps": 8,
+      "critic_rounds": 2,
+      "usage": {
+       "input_tokens": 51553,
+       "output_tokens": 1334,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 16,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000902",
+      "v000898",
+      "v000904",
+      "v000899",
+      "v000897",
+      "v000901",
+      "v000260",
+      "v000910"
+     ],
+     "brief": {
+      "category": "gaming",
+      "product": "gaming_headset",
+      "formats": [
+       "unboxing"
+      ],
+      "regions": [],
+      "min_followers": 500000,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "zh"
+     },
+     "critic_rounds": 2,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 0.875,
+      "ndcg@k": 0.9468036409583679,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "violations": {},
+     "relevant_available": 9
+    },
+    {
+     "id": "q21",
+     "query": "scented candle ASMR or aesthetic vlog content",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 78.0,
+      "llm_calls": 11,
+      "tool_calls": 9,
+      "tool_errors": 0,
+      "react_steps": 7,
+      "critic_rounds": 2,
+      "usage": {
+       "input_tokens": 57747,
+       "output_tokens": 1317,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 25,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000919",
+      "v000918",
+      "v000914",
+      "v000917",
+      "v000092",
+      "v000912",
+      "v000420",
+      "v000916"
+     ],
+     "brief": {
+      "category": "home",
+      "product": "scented_candle",
+      "formats": [
+       "asmr",
+       "vlog"
+      ],
+      "regions": [],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [
+       "aesthetic"
+      ],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "en"
+     },
+     "critic_rounds": 2,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 1.0,
+      "ndcg@k": 1.0,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "violations": {},
+     "relevant_available": 10
+    },
+    {
+     "id": "q22",
+     "query": "泡面吃播测评，泰国或越南",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 80.1,
+      "llm_calls": 10,
+      "tool_calls": 7,
+      "tool_errors": 0,
+      "react_steps": 6,
+      "critic_rounds": 2,
+      "usage": {
+       "input_tokens": 37355,
+       "output_tokens": 1141,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 14,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000930",
+      "v000932",
+      "v000927",
+      "v000929",
+      "v000926",
+      "v000308",
+      "v000440",
+      "v000939"
+     ],
+     "brief": {
+      "category": "food",
+      "product": "instant_noodles",
+      "formats": [
+       "review"
+      ],
+      "regions": [
+       "TH",
+       "VN"
+      ],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "zh"
+     },
+     "critic_rounds": 2,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 0.625,
+      "ndcg@k": 0.8305274790195324,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "violations": {},
+     "relevant_available": 8
+    },
+    {
+     "id": "q23",
+     "query": "denim jacket GRWM or haul videos from European creators",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 65.8,
+      "llm_calls": 10,
+      "tool_calls": 8,
+      "tool_errors": 0,
+      "react_steps": 6,
+      "critic_rounds": 2,
+      "usage": {
+       "input_tokens": 44148,
+       "output_tokens": 1237,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 16,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000941",
+      "v000948",
+      "v000946",
+      "v000209",
+      "v000947",
+      "v000945",
+      "v000954",
+      "v000942"
+     ],
+     "brief": {
+      "category": "fashion",
+      "product": "denim_jacket",
+      "formats": [
+       "grwm",
+       "haul"
+      ],
+      "regions": [
+       "UK",
+       "DE",
+       "FR"
+      ],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "en"
+     },
+     "critic_rounds": 2,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 0.875,
+      "ndcg@k": 0.9437905104960762,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 0.875,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+     ],
+     "violations": {},
+     "relevant_available": 10
+    },
+    {
+     "id": "q24",
+     "query": "宠物梳毛刷的前后对比，猫狗都可以",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 88.9,
+      "llm_calls": 11,
+      "tool_calls": 8,
+      "tool_errors": 0,
+      "react_steps": 7,
+      "critic_rounds": 2,
+      "usage": {
+       "input_tokens": 51405,
+       "output_tokens": 1360,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 31,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000587",
+      "v000063",
+      "v000956",
+      "v000963",
+      "v000320",
+      "v000961",
+      "v000095",
+      "v000958"
+     ],
+     "brief": {
+      "category": "pets",
+      "product": "pet_grooming_brush",
+      "formats": [
+       "before_after"
+      ],
+      "regions": [],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "zh"
+     },
+     "critic_rounds": 2,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 0.875,
+      "ndcg@k": 0.9437905104960762,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+     ],
+     "violations": {},
+     "relevant_available": 12
+    },
+    {
+     "id": "q25",
+     "query": "power bank comparison videos",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 74.7,
+      "llm_calls": 11,
+      "tool_calls": 8,
+      "tool_errors": 0,
+      "react_steps": 7,
+      "critic_rounds": 2,
+      "usage": {
+       "input_tokens": 49018,
+       "output_tokens": 1295,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 26,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000381",
+      "v000970",
+      "v000973",
+      "v000974",
+      "v000971",
+      "v000976",
+      "v000975",
+      "v000312"
+     ],
+     "brief": {
+      "category": "tech",
+      "product": "power_bank",
+      "formats": [
+       "comparison"
+      ],
+      "regions": [],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "en"
+     },
+     "critic_rounds": 2,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 1.0,
+      "ndcg@k": 1.0,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 1.0,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "violations": {},
+     "relevant_available": 9
+    },
+    {
+     "id": "q26",
+     "query": "适合夏天投放的连衣裙内容，美国，产品露出明显",
+     "status": "ok",
+     "stats": {
+      "latency_ms": 65.5,
+      "llm_calls": 11,
+      "tool_calls": 8,
+      "tool_errors": 0,
+      "react_steps": 7,
+      "critic_rounds": 2,
+      "usage": {
+       "input_tokens": 41865,
+       "output_tokens": 1191,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 14,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [
+      "v000560",
+      "v000989",
+      "v000984",
+      "v000986",
+      "v000997",
+      "v000245",
+      "v000985",
+      "v000990"
+     ],
+     "brief": {
+      "category": "fashion",
+      "product": "summer_dress",
+      "formats": [],
+      "regions": [
+       "US"
+      ],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": true,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [
+       "summer"
+      ],
+      "needs_clarification": false,
+      "clarifying_question": "",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "zh"
+     },
+     "critic_rounds": 2,
+     "clarify_correct": true,
+     "metrics": {
+      "precision@k": 1.0,
+      "recall@k": 0.875,
+      "ndcg@k": 0.9399333275650883,
+      "mrr": 1.0,
+      "violation_rate": 0.0,
+      "creator_diversity": 0.75,
+      "success": 1.0
+     },
+     "grades": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      2
+     ],
+     "violations": {},
+     "relevant_available": 10
+    },
+    {
+     "id": "q27",
+     "query": "帮我找点好视频",
+     "status": "clarify",
+     "stats": {
+      "latency_ms": 0.9,
+      "llm_calls": 1,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "react_steps": 0,
+      "critic_rounds": 0,
+      "usage": {
+       "input_tokens": 909,
+       "output_tokens": 123,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 0,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [],
+     "brief": {
+      "category": "",
+      "product": "",
+      "formats": [],
+      "regions": [],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": true,
+      "clarifying_question": "想推广什么产品或品类？目标市场（地区）和偏好的内容形式（如开箱 / 测评 / 教程）分别是什么？",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "zh"
+     },
+     "critic_rounds": 0,
+     "clarify_correct": true
+    },
+    {
+     "id": "q28",
+     "query": "I need some content for my campaign",
+     "status": "clarify",
+     "stats": {
+      "latency_ms": 0.9,
+      "llm_calls": 1,
+      "tool_calls": 0,
+      "tool_errors": 0,
+      "react_steps": 0,
+      "critic_rounds": 0,
+      "usage": {
+       "input_tokens": 913,
+       "output_tokens": 133,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "estimated": true
+      },
+      "working_set": 0,
+      "status": "ok"
+     },
+     "warnings": [],
+     "returned": [],
+     "brief": {
+      "category": "",
+      "product": "",
+      "formats": [],
+      "regions": [],
+      "min_followers": 0,
+      "max_followers": 0,
+      "product_visible": false,
+      "has_cta": false,
+      "prefer_authentic": false,
+      "exclude_sponsored": false,
+      "risk_tolerance": "strict",
+      "k": 8,
+      "keywords_en": [],
+      "needs_clarification": true,
+      "clarifying_question": "What product or category are you promoting, which markets should we target, and which content formats do you prefer (e.g. unboxing, review, tutorial)?",
+      "intent_type": "search",
+      "exclude_creators": [],
+      "language": "en"
+     },
+     "critic_rounds": 0,
+     "clarify_correct": true
+    }
+   ]
+  }
+ ]
+}

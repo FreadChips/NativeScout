@@ -1,0 +1,5432 @@
+[
+ {
+  "creator_id": "c0000",
+  "handle": "@blush_notes",
+  "niche": "beauty",
+  "region": "ID",
+  "followers": 6339,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.92
+  },
+  "authenticity": 0.7,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "beauty content creator based in ID | collabs via email"
+ },
+ {
+  "creator_id": "c0001",
+  "handle": "@thread_vibes",
+  "niche": "fashion",
+  "region": "PH",
+  "followers": 287184,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.8
+  },
+  "authenticity": 0.71,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fashion content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0002",
+  "handle": "@yumvibes",
+  "niche": "food",
+  "region": "MX",
+  "followers": 11998,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.43
+  },
+  "authenticity": 0.62,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "food content creator based in MX | collabs via email"
+ },
+ {
+  "creator_id": "c0003",
+  "handle": "@flex_daily10",
+  "niche": "fitness",
+  "region": "JP",
+  "followers": 461652,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.57
+  },
+  "authenticity": 0.94,
+  "brand_deals_90d": 3,
+  "verified": true,
+  "bio": "fitness content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0004",
+  "handle": "@gadgetera98",
+  "niche": "tech",
+  "region": "AU",
+  "followers": 12700,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.18
+  },
+  "authenticity": 0.9,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "tech content creator based in AU | collabs via email"
+ },
+ {
+  "creator_id": "c0005",
+  "handle": "@cozy_withsam",
+  "niche": "home",
+  "region": "BR",
+  "followers": 2005652,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.53
+  },
+  "authenticity": 0.82,
+  "brand_deals_90d": 5,
+  "verified": true,
+  "bio": "home content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0006",
+  "handle": "@whiskerwithsam51",
+  "niche": "pets",
+  "region": "US",
+  "followers": 19728,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.67
+  },
+  "authenticity": 0.63,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "pets content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0007",
+  "handle": "@camp.nomad",
+  "niche": "outdoor",
+  "region": "US",
+  "followers": 5989,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.44
+  },
+  "authenticity": 0.64,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "outdoor content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0008",
+  "handle": "@gg.club",
+  "niche": "gaming",
+  "region": "US",
+  "followers": 33229,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.26
+  },
+  "authenticity": 0.75,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "gaming content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0009",
+  "handle": "@lash_nomad",
+  "niche": "beauty",
+  "region": "SG",
+  "followers": 131337,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.9
+  },
+  "authenticity": 0.64,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "beauty content creator based in SG | collabs via email"
+ },
+ {
+  "creator_id": "c0010",
+  "handle": "@closetera",
+  "niche": "fashion",
+  "region": "UK",
+  "followers": 9849,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.74
+  },
+  "authenticity": 0.54,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "fashion content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0011",
+  "handle": "@chef.withsam23",
+  "niche": "food",
+  "region": "ID",
+  "followers": 27845,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.44
+  },
+  "authenticity": 0.86,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "food content creator based in ID | collabs via email"
+ },
+ {
+  "creator_id": "c0012",
+  "handle": "@flex_studio",
+  "niche": "fitness",
+  "region": "JP",
+  "followers": 575434,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.59
+  },
+  "authenticity": 0.91,
+  "brand_deals_90d": 6,
+  "verified": true,
+  "bio": "fitness content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0013",
+  "handle": "@techielife",
+  "niche": "tech",
+  "region": "VN",
+  "followers": 298528,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.21
+  },
+  "authenticity": 0.83,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "tech content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0014",
+  "handle": "@nestdaily",
+  "niche": "home",
+  "region": "BR",
+  "followers": 437391,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.68
+  },
+  "authenticity": 0.81,
+  "brand_deals_90d": 1,
+  "verified": true,
+  "bio": "home content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0015",
+  "handle": "@meownomad95",
+  "niche": "pets",
+  "region": "CA",
+  "followers": 325793,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.6
+  },
+  "authenticity": 0.66,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "pets content creator based in CA | collabs via email"
+ },
+ {
+  "creator_id": "c0016",
+  "handle": "@trail_lab79",
+  "niche": "outdoor",
+  "region": "MY",
+  "followers": 624826,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.4
+  },
+  "authenticity": 0.71,
+  "brand_deals_90d": 3,
+  "verified": true,
+  "bio": "outdoor content creator based in MY | collabs via email"
+ },
+ {
+  "creator_id": "c0017",
+  "handle": "@gg_daily",
+  "niche": "gaming",
+  "region": "JP",
+  "followers": 173330,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.17
+  },
+  "authenticity": 0.63,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "gaming content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0018",
+  "handle": "@skinlab.withsam46",
+  "niche": "beauty",
+  "region": "AU",
+  "followers": 120472,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.86
+  },
+  "authenticity": 0.75,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "beauty content creator based in AU | collabs via email"
+ },
+ {
+  "creator_id": "c0019",
+  "handle": "@fitchecknotes",
+  "niche": "fashion",
+  "region": "FR",
+  "followers": 17968,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.66
+  },
+  "authenticity": 0.86,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fashion content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0020",
+  "handle": "@bite.diaries",
+  "niche": "food",
+  "region": "JP",
+  "followers": 506410,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.5
+  },
+  "authenticity": 0.87,
+  "brand_deals_90d": 5,
+  "verified": true,
+  "bio": "food content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0021",
+  "handle": "@flexhq",
+  "niche": "fitness",
+  "region": "UK",
+  "followers": 208482,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.41
+  },
+  "authenticity": 0.66,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "fitness content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0022",
+  "handle": "@gadget_studio",
+  "niche": "tech",
+  "region": "CA",
+  "followers": 225896,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.33
+  },
+  "authenticity": 0.56,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "tech content creator based in CA | collabs via email"
+ },
+ {
+  "creator_id": "c0023",
+  "handle": "@decor.corner86",
+  "niche": "home",
+  "region": "AU",
+  "followers": 47055,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.52
+  },
+  "authenticity": 0.65,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "home content creator based in AU | collabs via email"
+ },
+ {
+  "creator_id": "c0024",
+  "handle": "@furrybylee",
+  "niche": "pets",
+  "region": "US",
+  "followers": 619360,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.53
+  },
+  "authenticity": 0.92,
+  "brand_deals_90d": 5,
+  "verified": false,
+  "bio": "pets content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0025",
+  "handle": "@peak.withsam",
+  "niche": "outdoor",
+  "region": "TH",
+  "followers": 27466,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.49
+  },
+  "authenticity": 0.74,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "outdoor content creator based in TH | collabs via email"
+ },
+ {
+  "creator_id": "c0026",
+  "handle": "@lootbox.vibes",
+  "niche": "gaming",
+  "region": "FR",
+  "followers": 359771,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.13
+  },
+  "authenticity": 0.67,
+  "brand_deals_90d": 3,
+  "verified": true,
+  "bio": "gaming content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0027",
+  "handle": "@skinlab_notes75",
+  "niche": "beauty",
+  "region": "US",
+  "followers": 66591,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.93
+  },
+  "authenticity": 0.8,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "beauty content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0028",
+  "handle": "@dripdiaries46",
+  "niche": "fashion",
+  "region": "BR",
+  "followers": 5995,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.8
+  },
+  "authenticity": 0.65,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fashion content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0029",
+  "handle": "@snack.bylee57",
+  "niche": "food",
+  "region": "VN",
+  "followers": 2168807,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.62
+  },
+  "authenticity": 0.84,
+  "brand_deals_90d": 5,
+  "verified": false,
+  "bio": "food content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0030",
+  "handle": "@lift_notes54",
+  "niche": "fitness",
+  "region": "VN",
+  "followers": 39515,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.48
+  },
+  "authenticity": 0.38,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "fitness content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0031",
+  "handle": "@unbox_bylee76",
+  "niche": "tech",
+  "region": "VN",
+  "followers": 1824289,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.33
+  },
+  "authenticity": 0.87,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "tech content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0032",
+  "handle": "@homebodycorner",
+  "niche": "home",
+  "region": "CA",
+  "followers": 65890,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.56
+  },
+  "authenticity": 0.42,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "home content creator based in CA | collabs via email"
+ },
+ {
+  "creator_id": "c0033",
+  "handle": "@whisker_notes7",
+  "niche": "pets",
+  "region": "FR",
+  "followers": 189375,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.52
+  },
+  "authenticity": 0.97,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "pets content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0034",
+  "handle": "@wildlab",
+  "niche": "outdoor",
+  "region": "VN",
+  "followers": 23973,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.51
+  },
+  "authenticity": 0.94,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "outdoor content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0035",
+  "handle": "@gg_corner",
+  "niche": "gaming",
+  "region": "DE",
+  "followers": 4504,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.09
+  },
+  "authenticity": 0.43,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "gaming content creator based in DE | collabs via email"
+ },
+ {
+  "creator_id": "c0036",
+  "handle": "@blushhq",
+  "niche": "beauty",
+  "region": "TH",
+  "followers": 3023180,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.71
+  },
+  "authenticity": 0.9,
+  "brand_deals_90d": 6,
+  "verified": true,
+  "bio": "beauty content creator based in TH | collabs via email"
+ },
+ {
+  "creator_id": "c0037",
+  "handle": "@styled_bylee15",
+  "niche": "fashion",
+  "region": "US",
+  "followers": 4990,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.74
+  },
+  "authenticity": 0.87,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fashion content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0038",
+  "handle": "@chef_corner16",
+  "niche": "food",
+  "region": "MY",
+  "followers": 41809,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.61
+  },
+  "authenticity": 0.77,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "food content creator based in MY | collabs via email"
+ },
+ {
+  "creator_id": "c0039",
+  "handle": "@corebylee70",
+  "niche": "fitness",
+  "region": "US",
+  "followers": 625214,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.48
+  },
+  "authenticity": 0.81,
+  "brand_deals_90d": 5,
+  "verified": false,
+  "bio": "fitness content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0040",
+  "handle": "@pixelated.club59",
+  "niche": "tech",
+  "region": "US",
+  "followers": 48965,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.37
+  },
+  "authenticity": 0.8,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "tech content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0041",
+  "handle": "@nestlab",
+  "niche": "home",
+  "region": "PH",
+  "followers": 16897,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.73
+  },
+  "authenticity": 0.53,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "home content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0042",
+  "handle": "@pupera",
+  "niche": "pets",
+  "region": "DE",
+  "followers": 6512,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.69
+  },
+  "authenticity": 0.46,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "pets content creator based in DE | collabs via email"
+ },
+ {
+  "creator_id": "c0043",
+  "handle": "@basecamp_lab",
+  "niche": "outdoor",
+  "region": "ID",
+  "followers": 15827,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.37
+  },
+  "authenticity": 0.49,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "outdoor content creator based in ID | collabs via email"
+ },
+ {
+  "creator_id": "c0044",
+  "handle": "@noscopeera",
+  "niche": "gaming",
+  "region": "BR",
+  "followers": 749928,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.17
+  },
+  "authenticity": 0.69,
+  "brand_deals_90d": 5,
+  "verified": false,
+  "bio": "gaming content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0045",
+  "handle": "@lash_life34",
+  "niche": "beauty",
+  "region": "MY",
+  "followers": 1396282,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.82
+  },
+  "authenticity": 0.78,
+  "brand_deals_90d": 2,
+  "verified": true,
+  "bio": "beauty content creator based in MY | collabs via email"
+ },
+ {
+  "creator_id": "c0046",
+  "handle": "@thread.diaries",
+  "niche": "fashion",
+  "region": "UK",
+  "followers": 132156,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.7
+  },
+  "authenticity": 0.79,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "fashion content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0047",
+  "handle": "@noodle.notes",
+  "niche": "food",
+  "region": "BR",
+  "followers": 17729,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.56
+  },
+  "authenticity": 0.9,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "food content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0048",
+  "handle": "@lifthq",
+  "niche": "fitness",
+  "region": "UK",
+  "followers": 280444,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.57
+  },
+  "authenticity": 0.59,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "fitness content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0049",
+  "handle": "@pixelatednotes11",
+  "niche": "tech",
+  "region": "JP",
+  "followers": 1242697,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.2
+  },
+  "authenticity": 0.53,
+  "brand_deals_90d": 8,
+  "verified": false,
+  "bio": "tech content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0050",
+  "handle": "@cozy_nomad45",
+  "niche": "home",
+  "region": "UK",
+  "followers": 24045,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.73
+  },
+  "authenticity": 0.74,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "home content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0051",
+  "handle": "@whisker_life",
+  "niche": "pets",
+  "region": "MY",
+  "followers": 51733,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.56
+  },
+  "authenticity": 0.88,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "pets content creator based in MY | collabs via email"
+ },
+ {
+  "creator_id": "c0052",
+  "handle": "@campnomad",
+  "niche": "outdoor",
+  "region": "VN",
+  "followers": 167432,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.44
+  },
+  "authenticity": 0.69,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "outdoor content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0053",
+  "handle": "@respawn.club",
+  "niche": "gaming",
+  "region": "SG",
+  "followers": 200643,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.31
+  },
+  "authenticity": 0.79,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "gaming content creator based in SG | collabs via email"
+ },
+ {
+  "creator_id": "c0054",
+  "handle": "@glow.bylee",
+  "niche": "beauty",
+  "region": "US",
+  "followers": 1765231,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.81
+  },
+  "authenticity": 0.54,
+  "brand_deals_90d": 4,
+  "verified": true,
+  "bio": "beauty content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0055",
+  "handle": "@closet.lab29",
+  "niche": "fashion",
+  "region": "FR",
+  "followers": 5949,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.79
+  },
+  "authenticity": 0.78,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "fashion content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0056",
+  "handle": "@noodleclub",
+  "niche": "food",
+  "region": "JP",
+  "followers": 12641,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.49
+  },
+  "authenticity": 0.63,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "food content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0057",
+  "handle": "@sweat_studio",
+  "niche": "fitness",
+  "region": "PH",
+  "followers": 2433685,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.62
+  },
+  "authenticity": 0.77,
+  "brand_deals_90d": 8,
+  "verified": true,
+  "bio": "fitness content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0058",
+  "handle": "@unbox_bylee",
+  "niche": "tech",
+  "region": "PH",
+  "followers": 596132,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.25
+  },
+  "authenticity": 0.94,
+  "brand_deals_90d": 4,
+  "verified": true,
+  "bio": "tech content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0059",
+  "handle": "@cozy_studio20",
+  "niche": "home",
+  "region": "UK",
+  "followers": 5817,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.55
+  },
+  "authenticity": 0.71,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "home content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0060",
+  "handle": "@meow.club",
+  "niche": "pets",
+  "region": "AU",
+  "followers": 5769,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.71
+  },
+  "authenticity": 0.85,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "pets content creator based in AU | collabs via email"
+ },
+ {
+  "creator_id": "c0061",
+  "handle": "@peak_withsam",
+  "niche": "outdoor",
+  "region": "FR",
+  "followers": 1817126,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.46
+  },
+  "authenticity": 0.53,
+  "brand_deals_90d": 5,
+  "verified": true,
+  "bio": "outdoor content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0062",
+  "handle": "@noscopelife65",
+  "niche": "gaming",
+  "region": "PH",
+  "followers": 89439,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.13
+  },
+  "authenticity": 0.61,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "gaming content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0063",
+  "handle": "@dewy.withsam51",
+  "niche": "beauty",
+  "region": "MX",
+  "followers": 182284,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.88
+  },
+  "authenticity": 0.57,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "beauty content creator based in MX | collabs via email"
+ },
+ {
+  "creator_id": "c0064",
+  "handle": "@drip.nomad",
+  "niche": "fashion",
+  "region": "US",
+  "followers": 21618,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.79
+  },
+  "authenticity": 0.61,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "fashion content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0065",
+  "handle": "@yum_nomad",
+  "niche": "food",
+  "region": "AU",
+  "followers": 14081,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.5
+  },
+  "authenticity": 0.94,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "food content creator based in AU | collabs via email"
+ },
+ {
+  "creator_id": "c0066",
+  "handle": "@sweat.club53",
+  "niche": "fitness",
+  "region": "UK",
+  "followers": 4293,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.45
+  },
+  "authenticity": 0.6,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "fitness content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0067",
+  "handle": "@techielab56",
+  "niche": "tech",
+  "region": "BR",
+  "followers": 34122,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.28
+  },
+  "authenticity": 0.28,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "tech content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0068",
+  "handle": "@tidystudio",
+  "niche": "home",
+  "region": "AU",
+  "followers": 1182170,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.53
+  },
+  "authenticity": 0.75,
+  "brand_deals_90d": 6,
+  "verified": false,
+  "bio": "home content creator based in AU | collabs via email"
+ },
+ {
+  "creator_id": "c0069",
+  "handle": "@furry.vibes5",
+  "niche": "pets",
+  "region": "UK",
+  "followers": 1924543,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.7
+  },
+  "authenticity": 0.75,
+  "brand_deals_90d": 6,
+  "verified": true,
+  "bio": "pets content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0070",
+  "handle": "@campnotes49",
+  "niche": "outdoor",
+  "region": "ID",
+  "followers": 1322212,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.33
+  },
+  "authenticity": 0.48,
+  "brand_deals_90d": 2,
+  "verified": true,
+  "bio": "outdoor content creator based in ID | collabs via email"
+ },
+ {
+  "creator_id": "c0071",
+  "handle": "@clutch.notes16",
+  "niche": "gaming",
+  "region": "MX",
+  "followers": 788884,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.26
+  },
+  "authenticity": 0.6,
+  "brand_deals_90d": 4,
+  "verified": false,
+  "bio": "gaming content creator based in MX | collabs via email"
+ },
+ {
+  "creator_id": "c0072",
+  "handle": "@skinlab_era",
+  "niche": "beauty",
+  "region": "MY",
+  "followers": 29273,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.81
+  },
+  "authenticity": 0.83,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "beauty content creator based in MY | collabs via email"
+ },
+ {
+  "creator_id": "c0073",
+  "handle": "@styled.studio",
+  "niche": "fashion",
+  "region": "DE",
+  "followers": 276783,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.71
+  },
+  "authenticity": 0.61,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fashion content creator based in DE | collabs via email"
+ },
+ {
+  "creator_id": "c0074",
+  "handle": "@yum_bylee",
+  "niche": "food",
+  "region": "MY",
+  "followers": 7436,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.46
+  },
+  "authenticity": 0.93,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "food content creator based in MY | collabs via email"
+ },
+ {
+  "creator_id": "c0075",
+  "handle": "@liftera",
+  "niche": "fitness",
+  "region": "US",
+  "followers": 1967718,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.44
+  },
+  "authenticity": 0.48,
+  "brand_deals_90d": 0,
+  "verified": true,
+  "bio": "fitness content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0076",
+  "handle": "@pixelatedwithsam",
+  "niche": "tech",
+  "region": "MX",
+  "followers": 12240,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.34
+  },
+  "authenticity": 0.54,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "tech content creator based in MX | collabs via email"
+ },
+ {
+  "creator_id": "c0077",
+  "handle": "@nestcorner63",
+  "niche": "home",
+  "region": "JP",
+  "followers": 175105,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.62
+  },
+  "authenticity": 0.5,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "home content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0078",
+  "handle": "@pawslab94",
+  "niche": "pets",
+  "region": "UK",
+  "followers": 5474,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.62
+  },
+  "authenticity": 0.72,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "pets content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0079",
+  "handle": "@wild.lab",
+  "niche": "outdoor",
+  "region": "JP",
+  "followers": 31821,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.29
+  },
+  "authenticity": 0.8,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "outdoor content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0080",
+  "handle": "@lootbox_diaries",
+  "niche": "gaming",
+  "region": "VN",
+  "followers": 58138,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.18
+  },
+  "authenticity": 0.98,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "gaming content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0081",
+  "handle": "@lashclub22",
+  "niche": "beauty",
+  "region": "ID",
+  "followers": 13636,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.72
+  },
+  "authenticity": 0.67,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "beauty content creator based in ID | collabs via email"
+ },
+ {
+  "creator_id": "c0082",
+  "handle": "@closet_daily",
+  "niche": "fashion",
+  "region": "JP",
+  "followers": 16842,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.59
+  },
+  "authenticity": 0.65,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fashion content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0083",
+  "handle": "@snack_club",
+  "niche": "food",
+  "region": "TH",
+  "followers": 573737,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.55
+  },
+  "authenticity": 0.77,
+  "brand_deals_90d": 2,
+  "verified": true,
+  "bio": "food content creator based in TH | collabs via email"
+ },
+ {
+  "creator_id": "c0084",
+  "handle": "@flex_club",
+  "niche": "fitness",
+  "region": "UK",
+  "followers": 1043093,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.5
+  },
+  "authenticity": 0.9,
+  "brand_deals_90d": 3,
+  "verified": true,
+  "bio": "fitness content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0085",
+  "handle": "@unboxnomad",
+  "niche": "tech",
+  "region": "JP",
+  "followers": 288047,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.15
+  },
+  "authenticity": 0.44,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "tech content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0086",
+  "handle": "@decorera",
+  "niche": "home",
+  "region": "US",
+  "followers": 254346,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.6
+  },
+  "authenticity": 0.39,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "home content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0087",
+  "handle": "@meow_era",
+  "niche": "pets",
+  "region": "US",
+  "followers": 81740,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.63
+  },
+  "authenticity": 0.59,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "pets content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0088",
+  "handle": "@wildnomad",
+  "niche": "outdoor",
+  "region": "MY",
+  "followers": 154688,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.29
+  },
+  "authenticity": 0.81,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "outdoor content creator based in MY | collabs via email"
+ },
+ {
+  "creator_id": "c0089",
+  "handle": "@lootboxera",
+  "niche": "gaming",
+  "region": "US",
+  "followers": 9342,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.29
+  },
+  "authenticity": 0.46,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "gaming content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0090",
+  "handle": "@glow_corner",
+  "niche": "beauty",
+  "region": "TH",
+  "followers": 419322,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.73
+  },
+  "authenticity": 0.69,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "beauty content creator based in TH | collabs via email"
+ },
+ {
+  "creator_id": "c0091",
+  "handle": "@fitcheckdiaries",
+  "niche": "fashion",
+  "region": "US",
+  "followers": 71988,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.65
+  },
+  "authenticity": 0.45,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fashion content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0092",
+  "handle": "@noodle_vibes",
+  "niche": "food",
+  "region": "BR",
+  "followers": 734763,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.55
+  },
+  "authenticity": 0.73,
+  "brand_deals_90d": 0,
+  "verified": true,
+  "bio": "food content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0093",
+  "handle": "@flex_daily75",
+  "niche": "fitness",
+  "region": "UK",
+  "followers": 428357,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.53
+  },
+  "authenticity": 0.42,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fitness content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0094",
+  "handle": "@gadget_withsam",
+  "niche": "tech",
+  "region": "UK",
+  "followers": 92500,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.21
+  },
+  "authenticity": 0.56,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "tech content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0095",
+  "handle": "@nest_diaries",
+  "niche": "home",
+  "region": "ID",
+  "followers": 246132,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.62
+  },
+  "authenticity": 0.77,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "home content creator based in ID | collabs via email"
+ },
+ {
+  "creator_id": "c0096",
+  "handle": "@puphq",
+  "niche": "pets",
+  "region": "TH",
+  "followers": 66944,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.57
+  },
+  "authenticity": 0.7,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "pets content creator based in TH | collabs via email"
+ },
+ {
+  "creator_id": "c0097",
+  "handle": "@trail_notes",
+  "niche": "outdoor",
+  "region": "UK",
+  "followers": 642577,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.41
+  },
+  "authenticity": 0.63,
+  "brand_deals_90d": 7,
+  "verified": false,
+  "bio": "outdoor content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0098",
+  "handle": "@noscope_nomad",
+  "niche": "gaming",
+  "region": "ID",
+  "followers": 44834,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.25
+  },
+  "authenticity": 0.86,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "gaming content creator based in ID | collabs via email"
+ },
+ {
+  "creator_id": "c0099",
+  "handle": "@blush.corner",
+  "niche": "beauty",
+  "region": "ID",
+  "followers": 58517,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.79
+  },
+  "authenticity": 0.69,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "beauty content creator based in ID | collabs via email"
+ },
+ {
+  "creator_id": "c0100",
+  "handle": "@closet.hq51",
+  "niche": "fashion",
+  "region": "MY",
+  "followers": 108457,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.68
+  },
+  "authenticity": 0.77,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "fashion content creator based in MY | collabs via email"
+ },
+ {
+  "creator_id": "c0101",
+  "handle": "@noodle_corner91",
+  "niche": "food",
+  "region": "US",
+  "followers": 7699,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.53
+  },
+  "authenticity": 0.69,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "food content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0102",
+  "handle": "@flexcorner",
+  "niche": "fitness",
+  "region": "SG",
+  "followers": 703011,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.5
+  },
+  "authenticity": 0.5,
+  "brand_deals_90d": 8,
+  "verified": true,
+  "bio": "fitness content creator based in SG | collabs via email"
+ },
+ {
+  "creator_id": "c0103",
+  "handle": "@unboxclub53",
+  "niche": "tech",
+  "region": "US",
+  "followers": 599394,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.15
+  },
+  "authenticity": 0.87,
+  "brand_deals_90d": 6,
+  "verified": false,
+  "bio": "tech content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0104",
+  "handle": "@cozy_hq30",
+  "niche": "home",
+  "region": "US",
+  "followers": 211263,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.64
+  },
+  "authenticity": 0.71,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "home content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0105",
+  "handle": "@pup.daily",
+  "niche": "pets",
+  "region": "VN",
+  "followers": 1627907,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.51
+  },
+  "authenticity": 0.22,
+  "brand_deals_90d": 4,
+  "verified": true,
+  "bio": "pets content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0106",
+  "handle": "@peak_era",
+  "niche": "outdoor",
+  "region": "PH",
+  "followers": 33154,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.31
+  },
+  "authenticity": 0.95,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "outdoor content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0107",
+  "handle": "@respawn.corner",
+  "niche": "gaming",
+  "region": "JP",
+  "followers": 226344,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.08
+  },
+  "authenticity": 0.89,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "gaming content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0108",
+  "handle": "@blush.vibes2",
+  "niche": "beauty",
+  "region": "MX",
+  "followers": 741455,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.9
+  },
+  "authenticity": 0.79,
+  "brand_deals_90d": 5,
+  "verified": false,
+  "bio": "beauty content creator based in MX | collabs via email"
+ },
+ {
+  "creator_id": "c0109",
+  "handle": "@fitcheck_lab",
+  "niche": "fashion",
+  "region": "TH",
+  "followers": 23450,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.72
+  },
+  "authenticity": 0.69,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "fashion content creator based in TH | collabs via email"
+ },
+ {
+  "creator_id": "c0110",
+  "handle": "@snacknomad55",
+  "niche": "food",
+  "region": "US",
+  "followers": 303017,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.65
+  },
+  "authenticity": 0.83,
+  "brand_deals_90d": 3,
+  "verified": true,
+  "bio": "food content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0111",
+  "handle": "@flex_vibes57",
+  "niche": "fitness",
+  "region": "MY",
+  "followers": 4741,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.46
+  },
+  "authenticity": 0.66,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "fitness content creator based in MY | collabs via email"
+ },
+ {
+  "creator_id": "c0112",
+  "handle": "@byte.withsam",
+  "niche": "tech",
+  "region": "JP",
+  "followers": 5064,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.19
+  },
+  "authenticity": 0.45,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "tech content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0113",
+  "handle": "@nestlife3",
+  "niche": "home",
+  "region": "US",
+  "followers": 239875,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.51
+  },
+  "authenticity": 0.51,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "home content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0114",
+  "handle": "@furry.studio",
+  "niche": "pets",
+  "region": "DE",
+  "followers": 58992,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.69
+  },
+  "authenticity": 0.89,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "pets content creator based in DE | collabs via email"
+ },
+ {
+  "creator_id": "c0115",
+  "handle": "@basecamp.notes65",
+  "niche": "outdoor",
+  "region": "AU",
+  "followers": 7476,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.37
+  },
+  "authenticity": 0.41,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "outdoor content creator based in AU | collabs via email"
+ },
+ {
+  "creator_id": "c0116",
+  "handle": "@lootbox.nomad",
+  "niche": "gaming",
+  "region": "UK",
+  "followers": 500759,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.25
+  },
+  "authenticity": 0.7,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "gaming content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0117",
+  "handle": "@dewy.lab19",
+  "niche": "beauty",
+  "region": "US",
+  "followers": 2602078,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.76
+  },
+  "authenticity": 0.67,
+  "brand_deals_90d": 7,
+  "verified": true,
+  "bio": "beauty content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0118",
+  "handle": "@dripnomad",
+  "niche": "fashion",
+  "region": "PH",
+  "followers": 220797,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.64
+  },
+  "authenticity": 0.51,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "fashion content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0119",
+  "handle": "@snack.vibes57",
+  "niche": "food",
+  "region": "TH",
+  "followers": 440929,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.56
+  },
+  "authenticity": 0.64,
+  "brand_deals_90d": 1,
+  "verified": true,
+  "bio": "food content creator based in TH | collabs via email"
+ },
+ {
+  "creator_id": "c0120",
+  "handle": "@sweat_lab",
+  "niche": "fitness",
+  "region": "JP",
+  "followers": 16195,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.41
+  },
+  "authenticity": 0.89,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "fitness content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0121",
+  "handle": "@unbox.era37",
+  "niche": "tech",
+  "region": "US",
+  "followers": 16943,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.29
+  },
+  "authenticity": 0.85,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "tech content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0122",
+  "handle": "@homebody_studio92",
+  "niche": "home",
+  "region": "US",
+  "followers": 278700,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.69
+  },
+  "authenticity": 0.67,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "home content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0123",
+  "handle": "@whiskerdiaries",
+  "niche": "pets",
+  "region": "US",
+  "followers": 676236,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.61
+  },
+  "authenticity": 0.6,
+  "brand_deals_90d": 5,
+  "verified": true,
+  "bio": "pets content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0124",
+  "handle": "@basecamp_club",
+  "niche": "outdoor",
+  "region": "US",
+  "followers": 516643,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.47
+  },
+  "authenticity": 0.9,
+  "brand_deals_90d": 7,
+  "verified": false,
+  "bio": "outdoor content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0125",
+  "handle": "@gg.studio",
+  "niche": "gaming",
+  "region": "SG",
+  "followers": 774744,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.29
+  },
+  "authenticity": 0.97,
+  "brand_deals_90d": 3,
+  "verified": true,
+  "bio": "gaming content creator based in SG | collabs via email"
+ },
+ {
+  "creator_id": "c0126",
+  "handle": "@blushclub95",
+  "niche": "beauty",
+  "region": "US",
+  "followers": 18436,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.76
+  },
+  "authenticity": 0.7,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "beauty content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0127",
+  "handle": "@driplife",
+  "niche": "fashion",
+  "region": "UK",
+  "followers": 294333,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.58
+  },
+  "authenticity": 0.49,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "fashion content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0128",
+  "handle": "@snackvibes",
+  "niche": "food",
+  "region": "FR",
+  "followers": 5830,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.54
+  },
+  "authenticity": 0.51,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "food content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0129",
+  "handle": "@sweat.vibes59",
+  "niche": "fitness",
+  "region": "MY",
+  "followers": 8495,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.44
+  },
+  "authenticity": 0.63,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fitness content creator based in MY | collabs via email"
+ },
+ {
+  "creator_id": "c0130",
+  "handle": "@techie.hq",
+  "niche": "tech",
+  "region": "DE",
+  "followers": 9387,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.22
+  },
+  "authenticity": 0.97,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "tech content creator based in DE | collabs via email"
+ },
+ {
+  "creator_id": "c0131",
+  "handle": "@nest.withsam",
+  "niche": "home",
+  "region": "US",
+  "followers": 75488,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.51
+  },
+  "authenticity": 0.32,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "home content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0132",
+  "handle": "@furryhq40",
+  "niche": "pets",
+  "region": "PH",
+  "followers": 1065686,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.51
+  },
+  "authenticity": 0.7,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "pets content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0133",
+  "handle": "@peak.club",
+  "niche": "outdoor",
+  "region": "UK",
+  "followers": 27977,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.41
+  },
+  "authenticity": 0.6,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "outdoor content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0134",
+  "handle": "@clutch_life",
+  "niche": "gaming",
+  "region": "JP",
+  "followers": 132692,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.14
+  },
+  "authenticity": 0.64,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "gaming content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0135",
+  "handle": "@lashclub",
+  "niche": "beauty",
+  "region": "ID",
+  "followers": 731335,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.94
+  },
+  "authenticity": 0.82,
+  "brand_deals_90d": 4,
+  "verified": true,
+  "bio": "beauty content creator based in ID | collabs via email"
+ },
+ {
+  "creator_id": "c0136",
+  "handle": "@fitcheckclub",
+  "niche": "fashion",
+  "region": "CA",
+  "followers": 2288118,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.75
+  },
+  "authenticity": 0.9,
+  "brand_deals_90d": 6,
+  "verified": true,
+  "bio": "fashion content creator based in CA | collabs via email"
+ },
+ {
+  "creator_id": "c0137",
+  "handle": "@bite.hq7",
+  "niche": "food",
+  "region": "FR",
+  "followers": 1840091,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.5
+  },
+  "authenticity": 0.73,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "food content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0138",
+  "handle": "@core_daily19",
+  "niche": "fitness",
+  "region": "JP",
+  "followers": 179785,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.59
+  },
+  "authenticity": 0.86,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fitness content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0139",
+  "handle": "@gadget.life",
+  "niche": "tech",
+  "region": "ID",
+  "followers": 25634,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.36
+  },
+  "authenticity": 0.9,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "tech content creator based in ID | collabs via email"
+ },
+ {
+  "creator_id": "c0140",
+  "handle": "@tidy.vibes",
+  "niche": "home",
+  "region": "US",
+  "followers": 674558,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.73
+  },
+  "authenticity": 0.75,
+  "brand_deals_90d": 3,
+  "verified": true,
+  "bio": "home content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0141",
+  "handle": "@whisker.notes",
+  "niche": "pets",
+  "region": "MY",
+  "followers": 691883,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.65
+  },
+  "authenticity": 0.64,
+  "brand_deals_90d": 2,
+  "verified": true,
+  "bio": "pets content creator based in MY | collabs via email"
+ },
+ {
+  "creator_id": "c0142",
+  "handle": "@trail.daily50",
+  "niche": "outdoor",
+  "region": "FR",
+  "followers": 50624,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.43
+  },
+  "authenticity": 0.86,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "outdoor content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0143",
+  "handle": "@lootbox_bylee",
+  "niche": "gaming",
+  "region": "US",
+  "followers": 32952,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.09
+  },
+  "authenticity": 0.83,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "gaming content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0144",
+  "handle": "@dewynotes94",
+  "niche": "beauty",
+  "region": "PH",
+  "followers": 492612,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.9
+  },
+  "authenticity": 0.82,
+  "brand_deals_90d": 0,
+  "verified": true,
+  "bio": "beauty content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0145",
+  "handle": "@fitcheck.daily",
+  "niche": "fashion",
+  "region": "DE",
+  "followers": 511131,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.68
+  },
+  "authenticity": 0.73,
+  "brand_deals_90d": 5,
+  "verified": false,
+  "bio": "fashion content creator based in DE | collabs via email"
+ },
+ {
+  "creator_id": "c0146",
+  "handle": "@noodle_hq",
+  "niche": "food",
+  "region": "BR",
+  "followers": 442894,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.58
+  },
+  "authenticity": 0.74,
+  "brand_deals_90d": 2,
+  "verified": true,
+  "bio": "food content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0147",
+  "handle": "@lift.corner56",
+  "niche": "fitness",
+  "region": "US",
+  "followers": 1305915,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.44
+  },
+  "authenticity": 0.6,
+  "brand_deals_90d": 4,
+  "verified": false,
+  "bio": "fitness content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0148",
+  "handle": "@pixelatedbylee",
+  "niche": "tech",
+  "region": "US",
+  "followers": 7257,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.34
+  },
+  "authenticity": 0.92,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "tech content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0149",
+  "handle": "@nestclub26",
+  "niche": "home",
+  "region": "VN",
+  "followers": 8074,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.61
+  },
+  "authenticity": 0.71,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "home content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0150",
+  "handle": "@furry.lab",
+  "niche": "pets",
+  "region": "FR",
+  "followers": 16443,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.64
+  },
+  "authenticity": 0.88,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "pets content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0151",
+  "handle": "@wild_hq",
+  "niche": "outdoor",
+  "region": "PH",
+  "followers": 479871,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.35
+  },
+  "authenticity": 0.33,
+  "brand_deals_90d": 2,
+  "verified": true,
+  "bio": "outdoor content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0152",
+  "handle": "@gg_diaries",
+  "niche": "gaming",
+  "region": "US",
+  "followers": 379548,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.18
+  },
+  "authenticity": 0.83,
+  "brand_deals_90d": 2,
+  "verified": true,
+  "bio": "gaming content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0153",
+  "handle": "@skinlab_nomad22",
+  "niche": "beauty",
+  "region": "JP",
+  "followers": 233903,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.8
+  },
+  "authenticity": 0.56,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "beauty content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0154",
+  "handle": "@closetnotes31",
+  "niche": "fashion",
+  "region": "US",
+  "followers": 258312,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.76
+  },
+  "authenticity": 0.96,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fashion content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0155",
+  "handle": "@noodleera",
+  "niche": "food",
+  "region": "FR",
+  "followers": 88976,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.58
+  },
+  "authenticity": 0.7,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "food content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0156",
+  "handle": "@lift_lab95",
+  "niche": "fitness",
+  "region": "UK",
+  "followers": 432374,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.42
+  },
+  "authenticity": 0.54,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fitness content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0157",
+  "handle": "@techie_life",
+  "niche": "tech",
+  "region": "DE",
+  "followers": 9877,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.24
+  },
+  "authenticity": 0.78,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "tech content creator based in DE | collabs via email"
+ },
+ {
+  "creator_id": "c0158",
+  "handle": "@nestnotes",
+  "niche": "home",
+  "region": "VN",
+  "followers": 178913,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.69
+  },
+  "authenticity": 0.65,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "home content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0159",
+  "handle": "@furry_corner",
+  "niche": "pets",
+  "region": "BR",
+  "followers": 5623,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.66
+  },
+  "authenticity": 0.7,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "pets content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0160",
+  "handle": "@trailbylee",
+  "niche": "outdoor",
+  "region": "ID",
+  "followers": 60779,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.34
+  },
+  "authenticity": 0.77,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "outdoor content creator based in ID | collabs via email"
+ },
+ {
+  "creator_id": "c0161",
+  "handle": "@respawn_daily",
+  "niche": "gaming",
+  "region": "UK",
+  "followers": 254124,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.23
+  },
+  "authenticity": 0.82,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "gaming content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0162",
+  "handle": "@lash_withsam",
+  "niche": "beauty",
+  "region": "BR",
+  "followers": 609566,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.88
+  },
+  "authenticity": 0.81,
+  "brand_deals_90d": 5,
+  "verified": false,
+  "bio": "beauty content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0163",
+  "handle": "@thread.vibes",
+  "niche": "fashion",
+  "region": "UK",
+  "followers": 2464638,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.82
+  },
+  "authenticity": 0.88,
+  "brand_deals_90d": 3,
+  "verified": true,
+  "bio": "fashion content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0164",
+  "handle": "@yum_lab",
+  "niche": "food",
+  "region": "BR",
+  "followers": 77542,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.64
+  },
+  "authenticity": 0.67,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "food content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0165",
+  "handle": "@flexdiaries11",
+  "niche": "fitness",
+  "region": "UK",
+  "followers": 2521802,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.44
+  },
+  "authenticity": 0.87,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "fitness content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0166",
+  "handle": "@techiestudio",
+  "niche": "tech",
+  "region": "BR",
+  "followers": 2171492,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.29
+  },
+  "authenticity": 0.82,
+  "brand_deals_90d": 9,
+  "verified": true,
+  "bio": "tech content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0167",
+  "handle": "@tidy_hq",
+  "niche": "home",
+  "region": "US",
+  "followers": 159881,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.64
+  },
+  "authenticity": 0.7,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "home content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0168",
+  "handle": "@pupvibes20",
+  "niche": "pets",
+  "region": "AU",
+  "followers": 219959,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.63
+  },
+  "authenticity": 0.73,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "pets content creator based in AU | collabs via email"
+ },
+ {
+  "creator_id": "c0169",
+  "handle": "@basecamp_notes",
+  "niche": "outdoor",
+  "region": "CA",
+  "followers": 100685,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.45
+  },
+  "authenticity": 0.7,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "outdoor content creator based in CA | collabs via email"
+ },
+ {
+  "creator_id": "c0170",
+  "handle": "@blush.hq",
+  "niche": "beauty",
+  "region": "US",
+  "followers": 26177,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.9
+  },
+  "authenticity": 0.84,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "beauty content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0171",
+  "handle": "@skinlab.hq",
+  "niche": "beauty",
+  "region": "US",
+  "followers": 108866,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.91
+  },
+  "authenticity": 0.85,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "beauty content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0172",
+  "handle": "@blushdiaries4",
+  "niche": "beauty",
+  "region": "US",
+  "followers": 210637,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.7
+  },
+  "authenticity": 0.6,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "beauty content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0173",
+  "handle": "@blush.era",
+  "niche": "beauty",
+  "region": "US",
+  "followers": 6424,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.94
+  },
+  "authenticity": 0.93,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "beauty content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0174",
+  "handle": "@skinlab.withsam",
+  "niche": "beauty",
+  "region": "US",
+  "followers": 17836,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.81
+  },
+  "authenticity": 0.49,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "beauty content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0175",
+  "handle": "@dewy.diaries",
+  "niche": "beauty",
+  "region": "US",
+  "followers": 4432,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.74
+  },
+  "authenticity": 0.83,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "beauty content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0176",
+  "handle": "@dewy.notes",
+  "niche": "beauty",
+  "region": "US",
+  "followers": 30128,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.81
+  },
+  "authenticity": 0.68,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "beauty content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0177",
+  "handle": "@dewycorner",
+  "niche": "beauty",
+  "region": "UK",
+  "followers": 4194,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.74
+  },
+  "authenticity": 0.7,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "beauty content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0178",
+  "handle": "@skinlabnomad",
+  "niche": "beauty",
+  "region": "US",
+  "followers": 6092,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.77
+  },
+  "authenticity": 0.62,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "beauty content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0179",
+  "handle": "@lash_bylee",
+  "niche": "beauty",
+  "region": "US",
+  "followers": 131251,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.85
+  },
+  "authenticity": 0.97,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "beauty content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0180",
+  "handle": "@skinlab_vibes",
+  "niche": "beauty",
+  "region": "US",
+  "followers": 3838,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.73
+  },
+  "authenticity": 0.98,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "beauty content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0181",
+  "handle": "@wild_studio",
+  "niche": "outdoor",
+  "region": "US",
+  "followers": 311066,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.5
+  },
+  "authenticity": 0.83,
+  "brand_deals_90d": 2,
+  "verified": true,
+  "bio": "outdoor content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0182",
+  "handle": "@peak.nomad",
+  "niche": "outdoor",
+  "region": "UK",
+  "followers": 163818,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.41
+  },
+  "authenticity": 0.75,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "outdoor content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0183",
+  "handle": "@wild.club",
+  "niche": "outdoor",
+  "region": "US",
+  "followers": 276091,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.41
+  },
+  "authenticity": 0.72,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "outdoor content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0184",
+  "handle": "@campdaily12",
+  "niche": "outdoor",
+  "region": "AU",
+  "followers": 121351,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.41
+  },
+  "authenticity": 0.67,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "outdoor content creator based in AU | collabs via email"
+ },
+ {
+  "creator_id": "c0185",
+  "handle": "@trail.era",
+  "niche": "outdoor",
+  "region": "US",
+  "followers": 15000,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.41
+  },
+  "authenticity": 0.94,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "outdoor content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0186",
+  "handle": "@wild_bylee66",
+  "niche": "outdoor",
+  "region": "UK",
+  "followers": 19669,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.37
+  },
+  "authenticity": 0.47,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "outdoor content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0187",
+  "handle": "@corenotes",
+  "niche": "fitness",
+  "region": "ID",
+  "followers": 1244454,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.59
+  },
+  "authenticity": 0.89,
+  "brand_deals_90d": 4,
+  "verified": true,
+  "bio": "fitness content creator based in ID | collabs via email"
+ },
+ {
+  "creator_id": "c0188",
+  "handle": "@sweat_era",
+  "niche": "fitness",
+  "region": "SG",
+  "followers": 1995131,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.51
+  },
+  "authenticity": 0.85,
+  "brand_deals_90d": 8,
+  "verified": true,
+  "bio": "fitness content creator based in SG | collabs via email"
+ },
+ {
+  "creator_id": "c0189",
+  "handle": "@flexbylee",
+  "niche": "fitness",
+  "region": "PH",
+  "followers": 63280,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.58
+  },
+  "authenticity": 0.87,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "fitness content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0190",
+  "handle": "@lift_era",
+  "niche": "fitness",
+  "region": "SG",
+  "followers": 231951,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.59
+  },
+  "authenticity": 0.64,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "fitness content creator based in SG | collabs via email"
+ },
+ {
+  "creator_id": "c0191",
+  "handle": "@core_vibes",
+  "niche": "fitness",
+  "region": "PH",
+  "followers": 82056,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.57
+  },
+  "authenticity": 0.88,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fitness content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0192",
+  "handle": "@sweat.daily",
+  "niche": "fitness",
+  "region": "SG",
+  "followers": 1079183,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.57
+  },
+  "authenticity": 0.94,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fitness content creator based in SG | collabs via email"
+ },
+ {
+  "creator_id": "c0193",
+  "handle": "@gainsdaily",
+  "niche": "fitness",
+  "region": "JP",
+  "followers": 253285,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.57
+  },
+  "authenticity": 0.63,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "fitness content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0194",
+  "handle": "@liftnomad",
+  "niche": "fitness",
+  "region": "ID",
+  "followers": 24999,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.38
+  },
+  "authenticity": 0.69,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "fitness content creator based in ID | collabs via email"
+ },
+ {
+  "creator_id": "c0195",
+  "handle": "@liftclub28",
+  "niche": "fitness",
+  "region": "VN",
+  "followers": 8781,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.48
+  },
+  "authenticity": 0.88,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "fitness content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0196",
+  "handle": "@sweatnotes43",
+  "niche": "fitness",
+  "region": "PH",
+  "followers": 10002,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.57
+  },
+  "authenticity": 0.88,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "fitness content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0197",
+  "handle": "@gadget.withsam",
+  "niche": "tech",
+  "region": "US",
+  "followers": 151423,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.26
+  },
+  "authenticity": 0.99,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "tech content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0198",
+  "handle": "@techiedaily84",
+  "niche": "tech",
+  "region": "JP",
+  "followers": 1365842,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.32
+  },
+  "authenticity": 0.62,
+  "brand_deals_90d": 8,
+  "verified": false,
+  "bio": "tech content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0199",
+  "handle": "@unbox_nomad",
+  "niche": "tech",
+  "region": "MX",
+  "followers": 171974,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.21
+  },
+  "authenticity": 0.27,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "tech content creator based in MX | collabs via email"
+ },
+ {
+  "creator_id": "c0200",
+  "handle": "@pixelated.bylee65",
+  "niche": "tech",
+  "region": "US",
+  "followers": 511178,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.25
+  },
+  "authenticity": 0.82,
+  "brand_deals_90d": 6,
+  "verified": true,
+  "bio": "tech content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0201",
+  "handle": "@gadgetlab",
+  "niche": "tech",
+  "region": "VN",
+  "followers": 2535738,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.15
+  },
+  "authenticity": 0.78,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "tech content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0202",
+  "handle": "@byte.diaries",
+  "niche": "tech",
+  "region": "MX",
+  "followers": 252865,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.29
+  },
+  "authenticity": 0.8,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "tech content creator based in MX | collabs via email"
+ },
+ {
+  "creator_id": "c0203",
+  "handle": "@byte_era39",
+  "niche": "tech",
+  "region": "US",
+  "followers": 2380713,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.26
+  },
+  "authenticity": 0.68,
+  "brand_deals_90d": 7,
+  "verified": true,
+  "bio": "tech content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0204",
+  "handle": "@unboxlife",
+  "niche": "tech",
+  "region": "US",
+  "followers": 30000,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.3
+  },
+  "authenticity": 0.9,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "tech content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0205",
+  "handle": "@pixelated.life",
+  "niche": "tech",
+  "region": "US",
+  "followers": 14570,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.36
+  },
+  "authenticity": 0.38,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "tech content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0206",
+  "handle": "@whiskerdaily",
+  "niche": "pets",
+  "region": "BR",
+  "followers": 154477,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.54
+  },
+  "authenticity": 0.69,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "pets content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0207",
+  "handle": "@pup_corner34",
+  "niche": "pets",
+  "region": "US",
+  "followers": 1294074,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.66
+  },
+  "authenticity": 0.78,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "pets content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0208",
+  "handle": "@paws.withsam49",
+  "niche": "pets",
+  "region": "JP",
+  "followers": 16990,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.55
+  },
+  "authenticity": 0.91,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "pets content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0209",
+  "handle": "@whisker.bylee",
+  "niche": "pets",
+  "region": "ID",
+  "followers": 2184794,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.7
+  },
+  "authenticity": 0.55,
+  "brand_deals_90d": 4,
+  "verified": true,
+  "bio": "pets content creator based in ID | collabs via email"
+ },
+ {
+  "creator_id": "c0210",
+  "handle": "@furry_studio",
+  "niche": "pets",
+  "region": "FR",
+  "followers": 455204,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.61
+  },
+  "authenticity": 0.75,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "pets content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0211",
+  "handle": "@meowdiaries39",
+  "niche": "pets",
+  "region": "US",
+  "followers": 1724685,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.53
+  },
+  "authenticity": 0.36,
+  "brand_deals_90d": 1,
+  "verified": true,
+  "bio": "pets content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0212",
+  "handle": "@puplab",
+  "niche": "pets",
+  "region": "US",
+  "followers": 5249,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.49
+  },
+  "authenticity": 0.28,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "pets content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0213",
+  "handle": "@snack_nomad53",
+  "niche": "food",
+  "region": "UK",
+  "followers": 2354673,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.45
+  },
+  "authenticity": 0.9,
+  "brand_deals_90d": 2,
+  "verified": true,
+  "bio": "food content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0214",
+  "handle": "@bite_hq",
+  "niche": "food",
+  "region": "UK",
+  "followers": 965317,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.56
+  },
+  "authenticity": 0.97,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "food content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0215",
+  "handle": "@snack_nomad",
+  "niche": "food",
+  "region": "UK",
+  "followers": 86430,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.46
+  },
+  "authenticity": 0.61,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "food content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0216",
+  "handle": "@bite.era",
+  "niche": "food",
+  "region": "UK",
+  "followers": 1071021,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.46
+  },
+  "authenticity": 0.41,
+  "brand_deals_90d": 4,
+  "verified": true,
+  "bio": "food content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0217",
+  "handle": "@yum_withsam",
+  "niche": "food",
+  "region": "AU",
+  "followers": 16109,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.6
+  },
+  "authenticity": 0.92,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "food content creator based in AU | collabs via email"
+ },
+ {
+  "creator_id": "c0218",
+  "handle": "@yum.club9",
+  "niche": "food",
+  "region": "UK",
+  "followers": 14901,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.51
+  },
+  "authenticity": 0.88,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "food content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0219",
+  "handle": "@dewy.studio",
+  "niche": "beauty",
+  "region": "TH",
+  "followers": 684004,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.89
+  },
+  "authenticity": 0.76,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "beauty content creator based in TH | collabs via email"
+ },
+ {
+  "creator_id": "c0220",
+  "handle": "@dewydiaries",
+  "niche": "beauty",
+  "region": "US",
+  "followers": 5977,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.72
+  },
+  "authenticity": 0.85,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "beauty content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0221",
+  "handle": "@dewy.vibes56",
+  "niche": "beauty",
+  "region": "BR",
+  "followers": 231704,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.88
+  },
+  "authenticity": 0.34,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "beauty content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0222",
+  "handle": "@glow_withsam",
+  "niche": "beauty",
+  "region": "PH",
+  "followers": 268789,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.8
+  },
+  "authenticity": 0.68,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "beauty content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0223",
+  "handle": "@blushbylee",
+  "niche": "beauty",
+  "region": "DE",
+  "followers": 460963,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.84
+  },
+  "authenticity": 0.6,
+  "brand_deals_90d": 0,
+  "verified": true,
+  "bio": "beauty content creator based in DE | collabs via email"
+ },
+ {
+  "creator_id": "c0224",
+  "handle": "@dewy.corner",
+  "niche": "beauty",
+  "region": "CA",
+  "followers": 53544,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.81
+  },
+  "authenticity": 0.76,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "beauty content creator based in CA | collabs via email"
+ },
+ {
+  "creator_id": "c0225",
+  "handle": "@blushera",
+  "niche": "beauty",
+  "region": "FR",
+  "followers": 805697,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.9
+  },
+  "authenticity": 0.56,
+  "brand_deals_90d": 7,
+  "verified": true,
+  "bio": "beauty content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0226",
+  "handle": "@skinlabvibes",
+  "niche": "beauty",
+  "region": "BR",
+  "followers": 15465,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.92
+  },
+  "authenticity": 0.47,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "beauty content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0227",
+  "handle": "@cozy.studio",
+  "niche": "home",
+  "region": "BR",
+  "followers": 19197,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.52
+  },
+  "authenticity": 0.43,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "home content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0228",
+  "handle": "@homebody_diaries",
+  "niche": "home",
+  "region": "DE",
+  "followers": 1968666,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.59
+  },
+  "authenticity": 0.74,
+  "brand_deals_90d": 4,
+  "verified": true,
+  "bio": "home content creator based in DE | collabs via email"
+ },
+ {
+  "creator_id": "c0229",
+  "handle": "@decor_bylee",
+  "niche": "home",
+  "region": "CA",
+  "followers": 18959,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.52
+  },
+  "authenticity": 0.86,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "home content creator based in CA | collabs via email"
+ },
+ {
+  "creator_id": "c0230",
+  "handle": "@gadget.bylee",
+  "niche": "tech",
+  "region": "JP",
+  "followers": 44497,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.26
+  },
+  "authenticity": 0.73,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "tech content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0231",
+  "handle": "@unboxwithsam",
+  "niche": "tech",
+  "region": "JP",
+  "followers": 2923216,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.14
+  },
+  "authenticity": 0.87,
+  "brand_deals_90d": 5,
+  "verified": false,
+  "bio": "tech content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0232",
+  "handle": "@techielife2",
+  "niche": "tech",
+  "region": "JP",
+  "followers": 780322,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.33
+  },
+  "authenticity": 0.33,
+  "brand_deals_90d": 8,
+  "verified": true,
+  "bio": "tech content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0233",
+  "handle": "@byte.diaries42",
+  "niche": "tech",
+  "region": "JP",
+  "followers": 7202,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.21
+  },
+  "authenticity": 0.83,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "tech content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0234",
+  "handle": "@techiebylee91",
+  "niche": "tech",
+  "region": "JP",
+  "followers": 166807,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.24
+  },
+  "authenticity": 0.86,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "tech content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0235",
+  "handle": "@gadgethq",
+  "niche": "tech",
+  "region": "JP",
+  "followers": 891647,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.18
+  },
+  "authenticity": 0.59,
+  "brand_deals_90d": 6,
+  "verified": false,
+  "bio": "tech content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0236",
+  "handle": "@gadget_daily",
+  "niche": "tech",
+  "region": "JP",
+  "followers": 197185,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.33
+  },
+  "authenticity": 0.82,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "tech content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0237",
+  "handle": "@byte.lab",
+  "niche": "tech",
+  "region": "JP",
+  "followers": 27854,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.28
+  },
+  "authenticity": 0.9,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "tech content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0238",
+  "handle": "@pixelated.club",
+  "niche": "tech",
+  "region": "JP",
+  "followers": 29799,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.36
+  },
+  "authenticity": 0.55,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "tech content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0239",
+  "handle": "@thread_nomad",
+  "niche": "fashion",
+  "region": "SG",
+  "followers": 68631,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.78
+  },
+  "authenticity": 0.71,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fashion content creator based in SG | collabs via email"
+ },
+ {
+  "creator_id": "c0240",
+  "handle": "@thread_hq98",
+  "niche": "fashion",
+  "region": "UK",
+  "followers": 120240,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.76
+  },
+  "authenticity": 0.42,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "fashion content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0241",
+  "handle": "@closet.withsam",
+  "niche": "fashion",
+  "region": "PH",
+  "followers": 106740,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.81
+  },
+  "authenticity": 0.35,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "fashion content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0242",
+  "handle": "@threadcorner",
+  "niche": "fashion",
+  "region": "AU",
+  "followers": 91835,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.62
+  },
+  "authenticity": 0.93,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "fashion content creator based in AU | collabs via email"
+ },
+ {
+  "creator_id": "c0243",
+  "handle": "@styled.nomad",
+  "niche": "fashion",
+  "region": "FR",
+  "followers": 111319,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.69
+  },
+  "authenticity": 0.82,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fashion content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0244",
+  "handle": "@fitcheck_withsam77",
+  "niche": "fashion",
+  "region": "BR",
+  "followers": 15000,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.62
+  },
+  "authenticity": 0.75,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "fashion content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0245",
+  "handle": "@drip.hq",
+  "niche": "fashion",
+  "region": "US",
+  "followers": 98578,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.78
+  },
+  "authenticity": 0.95,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "fashion content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0246",
+  "handle": "@styled_diaries",
+  "niche": "fashion",
+  "region": "UK",
+  "followers": 17386,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.79
+  },
+  "authenticity": 0.56,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "fashion content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0247",
+  "handle": "@glow.era",
+  "niche": "beauty",
+  "region": "US",
+  "followers": 28884,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.94
+  },
+  "authenticity": 0.9,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "beauty content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0248",
+  "handle": "@glowbylee",
+  "niche": "beauty",
+  "region": "FR",
+  "followers": 159335,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.78
+  },
+  "authenticity": 0.92,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "beauty content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0249",
+  "handle": "@dewy.nomad",
+  "niche": "beauty",
+  "region": "US",
+  "followers": 433058,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.77
+  },
+  "authenticity": 0.97,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "beauty content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0250",
+  "handle": "@skinlab_club7",
+  "niche": "beauty",
+  "region": "UK",
+  "followers": 2172991,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.75
+  },
+  "authenticity": 0.89,
+  "brand_deals_90d": 2,
+  "verified": true,
+  "bio": "beauty content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0251",
+  "handle": "@skinlab.bylee92",
+  "niche": "beauty",
+  "region": "DE",
+  "followers": 2421276,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.9
+  },
+  "authenticity": 0.78,
+  "brand_deals_90d": 4,
+  "verified": true,
+  "bio": "beauty content creator based in DE | collabs via email"
+ },
+ {
+  "creator_id": "c0252",
+  "handle": "@glow_vibes",
+  "niche": "beauty",
+  "region": "US",
+  "followers": 85165,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.72
+  },
+  "authenticity": 0.69,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "beauty content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0253",
+  "handle": "@glow.diaries",
+  "niche": "beauty",
+  "region": "DE",
+  "followers": 5429,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.85
+  },
+  "authenticity": 0.87,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "beauty content creator based in DE | collabs via email"
+ },
+ {
+  "creator_id": "c0254",
+  "handle": "@pawsnotes",
+  "niche": "pets",
+  "region": "TH",
+  "followers": 30205,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.59
+  },
+  "authenticity": 0.91,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "pets content creator based in TH | collabs via email"
+ },
+ {
+  "creator_id": "c0255",
+  "handle": "@pup.notes",
+  "niche": "pets",
+  "region": "PH",
+  "followers": 114926,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.53
+  },
+  "authenticity": 0.95,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "pets content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0256",
+  "handle": "@furry_club",
+  "niche": "pets",
+  "region": "US",
+  "followers": 848387,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.59
+  },
+  "authenticity": 0.72,
+  "brand_deals_90d": 8,
+  "verified": true,
+  "bio": "pets content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0257",
+  "handle": "@pup.hq",
+  "niche": "pets",
+  "region": "PH",
+  "followers": 768447,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.57
+  },
+  "authenticity": 0.68,
+  "brand_deals_90d": 3,
+  "verified": true,
+  "bio": "pets content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0258",
+  "handle": "@furry.era",
+  "niche": "pets",
+  "region": "PH",
+  "followers": 38023,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.65
+  },
+  "authenticity": 0.76,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "pets content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0259",
+  "handle": "@puplife",
+  "niche": "pets",
+  "region": "TH",
+  "followers": 3975,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.59
+  },
+  "authenticity": 0.77,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "pets content creator based in TH | collabs via email"
+ },
+ {
+  "creator_id": "c0260",
+  "handle": "@core_life",
+  "niche": "fitness",
+  "region": "TH",
+  "followers": 873387,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.49
+  },
+  "authenticity": 0.55,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "fitness content creator based in TH | collabs via email"
+ },
+ {
+  "creator_id": "c0261",
+  "handle": "@sweat_vibes27",
+  "niche": "fitness",
+  "region": "SG",
+  "followers": 807587,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.61
+  },
+  "authenticity": 0.61,
+  "brand_deals_90d": 6,
+  "verified": true,
+  "bio": "fitness content creator based in SG | collabs via email"
+ },
+ {
+  "creator_id": "c0262",
+  "handle": "@lift.nomad58",
+  "niche": "fitness",
+  "region": "US",
+  "followers": 114837,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.61
+  },
+  "authenticity": 0.87,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fitness content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0263",
+  "handle": "@lift_corner",
+  "niche": "fitness",
+  "region": "UK",
+  "followers": 155522,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.58
+  },
+  "authenticity": 0.73,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "fitness content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0264",
+  "handle": "@gains.vibes81",
+  "niche": "fitness",
+  "region": "BR",
+  "followers": 54005,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.4
+  },
+  "authenticity": 0.86,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "fitness content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0265",
+  "handle": "@sweat.diaries",
+  "niche": "fitness",
+  "region": "DE",
+  "followers": 70611,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.44
+  },
+  "authenticity": 0.57,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "fitness content creator based in DE | collabs via email"
+ },
+ {
+  "creator_id": "c0266",
+  "handle": "@corediaries",
+  "niche": "fitness",
+  "region": "ID",
+  "followers": 14018,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.61
+  },
+  "authenticity": 0.57,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "fitness content creator based in ID | collabs via email"
+ },
+ {
+  "creator_id": "c0267",
+  "handle": "@peak.hq35",
+  "niche": "outdoor",
+  "region": "AU",
+  "followers": 69449,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.32
+  },
+  "authenticity": 0.69,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "outdoor content creator based in AU | collabs via email"
+ },
+ {
+  "creator_id": "c0268",
+  "handle": "@peakera",
+  "niche": "outdoor",
+  "region": "AU",
+  "followers": 15463,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.34
+  },
+  "authenticity": 0.95,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "outdoor content creator based in AU | collabs via email"
+ },
+ {
+  "creator_id": "c0269",
+  "handle": "@camp_daily92",
+  "niche": "outdoor",
+  "region": "AU",
+  "followers": 33809,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.48
+  },
+  "authenticity": 0.72,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "outdoor content creator based in AU | collabs via email"
+ },
+ {
+  "creator_id": "c0270",
+  "handle": "@trail_studio53",
+  "niche": "outdoor",
+  "region": "AU",
+  "followers": 15710,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.46
+  },
+  "authenticity": 0.64,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "outdoor content creator based in AU | collabs via email"
+ },
+ {
+  "creator_id": "c0271",
+  "handle": "@noodlelab",
+  "niche": "food",
+  "region": "VN",
+  "followers": 22125,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.58
+  },
+  "authenticity": 0.31,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "food content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0272",
+  "handle": "@biteera",
+  "niche": "food",
+  "region": "MY",
+  "followers": 194866,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.46
+  },
+  "authenticity": 0.91,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "food content creator based in MY | collabs via email"
+ },
+ {
+  "creator_id": "c0273",
+  "handle": "@chef_life",
+  "niche": "food",
+  "region": "SG",
+  "followers": 742568,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.6
+  },
+  "authenticity": 0.77,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "food content creator based in SG | collabs via email"
+ },
+ {
+  "creator_id": "c0274",
+  "handle": "@noodlenotes",
+  "niche": "food",
+  "region": "VN",
+  "followers": 41453,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.58
+  },
+  "authenticity": 0.69,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "food content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0275",
+  "handle": "@snack.diaries",
+  "niche": "food",
+  "region": "PH",
+  "followers": 21973,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.44
+  },
+  "authenticity": 0.77,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "food content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0276",
+  "handle": "@bite.nomad",
+  "niche": "food",
+  "region": "MY",
+  "followers": 689831,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.6
+  },
+  "authenticity": 0.73,
+  "brand_deals_90d": 6,
+  "verified": false,
+  "bio": "food content creator based in MY | collabs via email"
+ },
+ {
+  "creator_id": "c0277",
+  "handle": "@snack.studio",
+  "niche": "food",
+  "region": "SG",
+  "followers": 6675,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.5
+  },
+  "authenticity": 0.57,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "food content creator based in SG | collabs via email"
+ },
+ {
+  "creator_id": "c0278",
+  "handle": "@byte_diaries",
+  "niche": "tech",
+  "region": "CA",
+  "followers": 470202,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.14
+  },
+  "authenticity": 0.6,
+  "brand_deals_90d": 2,
+  "verified": true,
+  "bio": "tech content creator based in CA | collabs via email"
+ },
+ {
+  "creator_id": "c0279",
+  "handle": "@pixelated.lab",
+  "niche": "tech",
+  "region": "CA",
+  "followers": 29537,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.32
+  },
+  "authenticity": 0.84,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "tech content creator based in CA | collabs via email"
+ },
+ {
+  "creator_id": "c0280",
+  "handle": "@pixelated.era",
+  "niche": "tech",
+  "region": "US",
+  "followers": 99860,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.23
+  },
+  "authenticity": 0.81,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "tech content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0281",
+  "handle": "@gadgetstudio",
+  "niche": "tech",
+  "region": "US",
+  "followers": 5931,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.33
+  },
+  "authenticity": 0.65,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "tech content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0282",
+  "handle": "@unboxvibes",
+  "niche": "tech",
+  "region": "US",
+  "followers": 8370,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.35
+  },
+  "authenticity": 0.56,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "tech content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0283",
+  "handle": "@lift.daily53",
+  "niche": "fitness",
+  "region": "PH",
+  "followers": 16479,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.5
+  },
+  "authenticity": 0.88,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "fitness content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0284",
+  "handle": "@gainslab31",
+  "niche": "fitness",
+  "region": "UK",
+  "followers": 4425,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.49
+  },
+  "authenticity": 0.73,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "fitness content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0285",
+  "handle": "@gains.diaries31",
+  "niche": "fitness",
+  "region": "BR",
+  "followers": 150000,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.4
+  },
+  "authenticity": 0.66,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "fitness content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0286",
+  "handle": "@lift_life",
+  "niche": "fitness",
+  "region": "AU",
+  "followers": 9063,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.56
+  },
+  "authenticity": 0.94,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fitness content creator based in AU | collabs via email"
+ },
+ {
+  "creator_id": "c0287",
+  "handle": "@flex_withsam8",
+  "niche": "fitness",
+  "region": "US",
+  "followers": 5442,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.41
+  },
+  "authenticity": 0.76,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "fitness content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0288",
+  "handle": "@sweatbylee",
+  "niche": "fitness",
+  "region": "PH",
+  "followers": 5489,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.5
+  },
+  "authenticity": 0.55,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "fitness content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0289",
+  "handle": "@blush.daily",
+  "niche": "beauty",
+  "region": "BR",
+  "followers": 652513,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.89
+  },
+  "authenticity": 0.89,
+  "brand_deals_90d": 6,
+  "verified": false,
+  "bio": "beauty content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0290",
+  "handle": "@skinlabcorner",
+  "niche": "beauty",
+  "region": "BR",
+  "followers": 11323,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.88
+  },
+  "authenticity": 0.75,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "beauty content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0291",
+  "handle": "@dewy_notes",
+  "niche": "beauty",
+  "region": "BR",
+  "followers": 2342196,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.82
+  },
+  "authenticity": 0.25,
+  "brand_deals_90d": 6,
+  "verified": false,
+  "bio": "beauty content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0292",
+  "handle": "@dewy.vibes",
+  "niche": "beauty",
+  "region": "BR",
+  "followers": 8250,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.84
+  },
+  "authenticity": 0.87,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "beauty content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0293",
+  "handle": "@lash_diaries",
+  "niche": "beauty",
+  "region": "MX",
+  "followers": 4309,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.78
+  },
+  "authenticity": 0.67,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "beauty content creator based in MX | collabs via email"
+ },
+ {
+  "creator_id": "c0294",
+  "handle": "@lash_era",
+  "niche": "beauty",
+  "region": "AU",
+  "followers": 64729,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.82
+  },
+  "authenticity": 0.85,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "beauty content creator based in AU | collabs via email"
+ },
+ {
+  "creator_id": "c0295",
+  "handle": "@dewybylee",
+  "niche": "beauty",
+  "region": "MX",
+  "followers": 3780,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.79
+  },
+  "authenticity": 0.66,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "beauty content creator based in MX | collabs via email"
+ },
+ {
+  "creator_id": "c0296",
+  "handle": "@decordiaries",
+  "niche": "home",
+  "region": "CA",
+  "followers": 140703,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.57
+  },
+  "authenticity": 0.59,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "home content creator based in CA | collabs via email"
+ },
+ {
+  "creator_id": "c0297",
+  "handle": "@tidyvibes",
+  "niche": "home",
+  "region": "BR",
+  "followers": 6595,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.5
+  },
+  "authenticity": 0.62,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "home content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0298",
+  "handle": "@respawnera",
+  "niche": "gaming",
+  "region": "US",
+  "followers": 500960,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.18
+  },
+  "authenticity": 0.69,
+  "brand_deals_90d": 5,
+  "verified": true,
+  "bio": "gaming content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0299",
+  "handle": "@clutch_corner",
+  "niche": "gaming",
+  "region": "PH",
+  "followers": 631930,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.3
+  },
+  "authenticity": 0.64,
+  "brand_deals_90d": 5,
+  "verified": true,
+  "bio": "gaming content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0300",
+  "handle": "@lootbox_hq",
+  "niche": "gaming",
+  "region": "VN",
+  "followers": 2564641,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.22
+  },
+  "authenticity": 0.73,
+  "brand_deals_90d": 5,
+  "verified": true,
+  "bio": "gaming content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0301",
+  "handle": "@clutchnomad",
+  "niche": "gaming",
+  "region": "US",
+  "followers": 150000,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.29
+  },
+  "authenticity": 0.65,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "gaming content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0302",
+  "handle": "@respawnhq78",
+  "niche": "gaming",
+  "region": "TH",
+  "followers": 2507118,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.23
+  },
+  "authenticity": 0.84,
+  "brand_deals_90d": 3,
+  "verified": true,
+  "bio": "gaming content creator based in TH | collabs via email"
+ },
+ {
+  "creator_id": "c0303",
+  "handle": "@noscope_nomad18",
+  "niche": "gaming",
+  "region": "UK",
+  "followers": 18119,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.31
+  },
+  "authenticity": 0.79,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "gaming content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0304",
+  "handle": "@decor_vibes",
+  "niche": "home",
+  "region": "TH",
+  "followers": 79844,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.73
+  },
+  "authenticity": 0.91,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "home content creator based in TH | collabs via email"
+ },
+ {
+  "creator_id": "c0305",
+  "handle": "@homebody.corner",
+  "niche": "home",
+  "region": "US",
+  "followers": 12646,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.72
+  },
+  "authenticity": 0.56,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "home content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0306",
+  "handle": "@cozy_vibes",
+  "niche": "home",
+  "region": "BR",
+  "followers": 62638,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.53
+  },
+  "authenticity": 0.55,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "home content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0307",
+  "handle": "@decor.withsam73",
+  "niche": "home",
+  "region": "US",
+  "followers": 371421,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.63
+  },
+  "authenticity": 0.87,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "home content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0308",
+  "handle": "@decor_club",
+  "niche": "home",
+  "region": "PH",
+  "followers": 832419,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.72
+  },
+  "authenticity": 0.57,
+  "brand_deals_90d": 3,
+  "verified": true,
+  "bio": "home content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0309",
+  "handle": "@homebody.daily",
+  "niche": "home",
+  "region": "BR",
+  "followers": 14637,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.65
+  },
+  "authenticity": 0.95,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "home content creator based in BR | collabs via email"
+ },
+ {
+  "creator_id": "c0310",
+  "handle": "@noodle.bylee",
+  "niche": "food",
+  "region": "TH",
+  "followers": 227140,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.48
+  },
+  "authenticity": 0.89,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "food content creator based in TH | collabs via email"
+ },
+ {
+  "creator_id": "c0311",
+  "handle": "@chef_corner",
+  "niche": "food",
+  "region": "VN",
+  "followers": 12711,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.51
+  },
+  "authenticity": 0.85,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "food content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0312",
+  "handle": "@snacklife",
+  "niche": "food",
+  "region": "VN",
+  "followers": 11870,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.66
+  },
+  "authenticity": 0.8,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "food content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0313",
+  "handle": "@yumlife",
+  "niche": "food",
+  "region": "VN",
+  "followers": 283168,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.5
+  },
+  "authenticity": 0.52,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "food content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0314",
+  "handle": "@yum_vibes",
+  "niche": "food",
+  "region": "TH",
+  "followers": 2950776,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.62
+  },
+  "authenticity": 0.73,
+  "brand_deals_90d": 8,
+  "verified": true,
+  "bio": "food content creator based in TH | collabs via email"
+ },
+ {
+  "creator_id": "c0315",
+  "handle": "@bite.diaries68",
+  "niche": "food",
+  "region": "CA",
+  "followers": 308549,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.51
+  },
+  "authenticity": 0.84,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "food content creator based in CA | collabs via email"
+ },
+ {
+  "creator_id": "c0316",
+  "handle": "@chefwithsam53",
+  "niche": "food",
+  "region": "VN",
+  "followers": 1663408,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.5
+  },
+  "authenticity": 0.98,
+  "brand_deals_90d": 8,
+  "verified": false,
+  "bio": "food content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0317",
+  "handle": "@bite.daily38",
+  "niche": "food",
+  "region": "TH",
+  "followers": 8783,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.6
+  },
+  "authenticity": 0.57,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "food content creator based in TH | collabs via email"
+ },
+ {
+  "creator_id": "c0318",
+  "handle": "@closetstudio73",
+  "niche": "fashion",
+  "region": "FR",
+  "followers": 258645,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.66
+  },
+  "authenticity": 0.83,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "fashion content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0319",
+  "handle": "@drip_diaries",
+  "niche": "fashion",
+  "region": "UK",
+  "followers": 8890,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.72
+  },
+  "authenticity": 0.94,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "fashion content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0320",
+  "handle": "@drip.withsam",
+  "niche": "fashion",
+  "region": "FR",
+  "followers": 246464,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.67
+  },
+  "authenticity": 0.65,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "fashion content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0321",
+  "handle": "@closetvibes54",
+  "niche": "fashion",
+  "region": "FR",
+  "followers": 1074220,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.67
+  },
+  "authenticity": 0.33,
+  "brand_deals_90d": 3,
+  "verified": true,
+  "bio": "fashion content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0322",
+  "handle": "@thread.lab37",
+  "niche": "fashion",
+  "region": "CA",
+  "followers": 1389167,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.71
+  },
+  "authenticity": 0.67,
+  "brand_deals_90d": 3,
+  "verified": true,
+  "bio": "fashion content creator based in CA | collabs via email"
+ },
+ {
+  "creator_id": "c0323",
+  "handle": "@closetvibes",
+  "niche": "fashion",
+  "region": "FR",
+  "followers": 150910,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.66
+  },
+  "authenticity": 0.94,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "fashion content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0324",
+  "handle": "@closet.era",
+  "niche": "fashion",
+  "region": "FR",
+  "followers": 23396,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.71
+  },
+  "authenticity": 0.93,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "fashion content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0325",
+  "handle": "@meowlife68",
+  "niche": "pets",
+  "region": "UK",
+  "followers": 4853,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.52
+  },
+  "authenticity": 0.87,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "pets content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0326",
+  "handle": "@meow_club",
+  "niche": "pets",
+  "region": "MX",
+  "followers": 315798,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.59
+  },
+  "authenticity": 0.86,
+  "brand_deals_90d": 3,
+  "verified": true,
+  "bio": "pets content creator based in MX | collabs via email"
+ },
+ {
+  "creator_id": "c0327",
+  "handle": "@whisker_vibes",
+  "niche": "pets",
+  "region": "CA",
+  "followers": 101486,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.64
+  },
+  "authenticity": 0.53,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "pets content creator based in CA | collabs via email"
+ },
+ {
+  "creator_id": "c0328",
+  "handle": "@whiskerdiaries8",
+  "niche": "pets",
+  "region": "PH",
+  "followers": 852957,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.7
+  },
+  "authenticity": 0.97,
+  "brand_deals_90d": 5,
+  "verified": true,
+  "bio": "pets content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0329",
+  "handle": "@meow.vibes8",
+  "niche": "pets",
+  "region": "UK",
+  "followers": 150115,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.54
+  },
+  "authenticity": 0.59,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "pets content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0330",
+  "handle": "@whiskerhq26",
+  "niche": "pets",
+  "region": "UK",
+  "followers": 3988,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.5
+  },
+  "authenticity": 0.62,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "pets content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0331",
+  "handle": "@gadgetclub79",
+  "niche": "tech",
+  "region": "SG",
+  "followers": 7335,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.2
+  },
+  "authenticity": 0.81,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "tech content creator based in SG | collabs via email"
+ },
+ {
+  "creator_id": "c0332",
+  "handle": "@byte_diaries12",
+  "niche": "tech",
+  "region": "DE",
+  "followers": 14834,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.24
+  },
+  "authenticity": 0.48,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "tech content creator based in DE | collabs via email"
+ },
+ {
+  "creator_id": "c0333",
+  "handle": "@pixelated_corner74",
+  "niche": "tech",
+  "region": "CA",
+  "followers": 258118,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.28
+  },
+  "authenticity": 0.26,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "tech content creator based in CA | collabs via email"
+ },
+ {
+  "creator_id": "c0334",
+  "handle": "@techiecorner",
+  "niche": "tech",
+  "region": "ID",
+  "followers": 2433180,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.18
+  },
+  "authenticity": 0.81,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "tech content creator based in ID | collabs via email"
+ },
+ {
+  "creator_id": "c0335",
+  "handle": "@unbox.corner",
+  "niche": "tech",
+  "region": "US",
+  "followers": 6728,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.31
+  },
+  "authenticity": 0.49,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "tech content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0336",
+  "handle": "@drip_daily16",
+  "niche": "fashion",
+  "region": "US",
+  "followers": 786679,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.64
+  },
+  "authenticity": 0.92,
+  "brand_deals_90d": 2,
+  "verified": true,
+  "bio": "fashion content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0337",
+  "handle": "@thread.studio",
+  "niche": "fashion",
+  "region": "US",
+  "followers": 87233,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.65
+  },
+  "authenticity": 0.85,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "fashion content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0338",
+  "handle": "@thread_corner",
+  "niche": "fashion",
+  "region": "US",
+  "followers": 635411,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.63
+  },
+  "authenticity": 0.77,
+  "brand_deals_90d": 9,
+  "verified": true,
+  "bio": "fashion content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0339",
+  "handle": "@closet.hq24",
+  "niche": "fashion",
+  "region": "US",
+  "followers": 611190,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.68
+  },
+  "authenticity": 0.8,
+  "brand_deals_90d": 9,
+  "verified": true,
+  "bio": "fashion content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0340",
+  "handle": "@fitcheckhq",
+  "niche": "fashion",
+  "region": "US",
+  "followers": 21895,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.81
+  },
+  "authenticity": 0.77,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "fashion content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0341",
+  "handle": "@styledstudio80",
+  "niche": "fashion",
+  "region": "FR",
+  "followers": 36924,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.77
+  },
+  "authenticity": 0.83,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "fashion content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0342",
+  "handle": "@closet_bylee",
+  "niche": "fashion",
+  "region": "US",
+  "followers": 156852,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.82
+  },
+  "authenticity": 0.74,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fashion content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0343",
+  "handle": "@styled.hq",
+  "niche": "fashion",
+  "region": "US",
+  "followers": 3820,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.62
+  },
+  "authenticity": 0.7,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "fashion content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0344",
+  "handle": "@trail.club",
+  "niche": "outdoor",
+  "region": "PH",
+  "followers": 7487,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.3
+  },
+  "authenticity": 0.49,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "outdoor content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0345",
+  "handle": "@gg.daily",
+  "niche": "gaming",
+  "region": "JP",
+  "followers": 7487,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.27
+  },
+  "authenticity": 0.77,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "gaming content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0346",
+  "handle": "@sweat_daily91",
+  "niche": "fitness",
+  "region": "SG",
+  "followers": 6100,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.48
+  },
+  "authenticity": 0.59,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "fitness content creator based in SG | collabs via email"
+ },
+ {
+  "creator_id": "c0347",
+  "handle": "@yumbylee",
+  "niche": "food",
+  "region": "VN",
+  "followers": 8881,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.43
+  },
+  "authenticity": 0.72,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "food content creator based in VN | collabs via email"
+ },
+ {
+  "creator_id": "c0348",
+  "handle": "@pixelated_corner",
+  "niche": "tech",
+  "region": "UK",
+  "followers": 22474,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.2
+  },
+  "authenticity": 0.6,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "tech content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0349",
+  "handle": "@whisker_diaries",
+  "niche": "pets",
+  "region": "FR",
+  "followers": 23069,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.52
+  },
+  "authenticity": 0.44,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "pets content creator based in FR | collabs via email"
+ },
+ {
+  "creator_id": "c0350",
+  "handle": "@furry.vibes",
+  "niche": "pets",
+  "region": "CA",
+  "followers": 14328,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.62
+  },
+  "authenticity": 0.33,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "pets content creator based in CA | collabs via email"
+ },
+ {
+  "creator_id": "c0351",
+  "handle": "@noscopediaries",
+  "niche": "gaming",
+  "region": "DE",
+  "followers": 30245,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.22
+  },
+  "authenticity": 0.94,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "gaming content creator based in DE | collabs via email"
+ },
+ {
+  "creator_id": "c0352",
+  "handle": "@chef.hq87",
+  "niche": "food",
+  "region": "MY",
+  "followers": 16653,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.51
+  },
+  "authenticity": 0.72,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "food content creator based in MY | collabs via email"
+ },
+ {
+  "creator_id": "c0353",
+  "handle": "@pawsstudio34",
+  "niche": "pets",
+  "region": "CA",
+  "followers": 3793,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.5
+  },
+  "authenticity": 0.78,
+  "brand_deals_90d": 3,
+  "verified": false,
+  "bio": "pets content creator based in CA | collabs via email"
+ },
+ {
+  "creator_id": "c0354",
+  "handle": "@pup_hq",
+  "niche": "pets",
+  "region": "UK",
+  "followers": 26830,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.7
+  },
+  "authenticity": 0.61,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "pets content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0355",
+  "handle": "@respawnclub",
+  "niche": "gaming",
+  "region": "US",
+  "followers": 28215,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.12
+  },
+  "authenticity": 0.81,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "gaming content creator based in US | collabs via email"
+ },
+ {
+  "creator_id": "c0356",
+  "handle": "@gainsnotes",
+  "niche": "fitness",
+  "region": "UK",
+  "followers": 19128,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.5
+  },
+  "authenticity": 0.7,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "fitness content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0357",
+  "handle": "@unbox.diaries",
+  "niche": "tech",
+  "region": "UK",
+  "followers": 9647,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.27
+  },
+  "authenticity": 0.78,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "tech content creator based in UK | collabs via email"
+ },
+ {
+  "creator_id": "c0358",
+  "handle": "@clutch.diaries",
+  "niche": "gaming",
+  "region": "JP",
+  "followers": 5454,
+  "audience": {
+   "top_age": "35-44",
+   "female_ratio": 0.16
+  },
+  "authenticity": 0.84,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "gaming content creator based in JP | collabs via email"
+ },
+ {
+  "creator_id": "c0359",
+  "handle": "@clutchdaily",
+  "niche": "gaming",
+  "region": "ID",
+  "followers": 8377,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.15
+  },
+  "authenticity": 0.71,
+  "brand_deals_90d": 2,
+  "verified": false,
+  "bio": "gaming content creator based in ID | collabs via email"
+ },
+ {
+  "creator_id": "c0360",
+  "handle": "@drip.lab10",
+  "niche": "fashion",
+  "region": "PH",
+  "followers": 4518,
+  "audience": {
+   "top_age": "25-34",
+   "female_ratio": 0.58
+  },
+  "authenticity": 0.24,
+  "brand_deals_90d": 1,
+  "verified": false,
+  "bio": "fashion content creator based in PH | collabs via email"
+ },
+ {
+  "creator_id": "c0361",
+  "handle": "@pup.nomad66",
+  "niche": "pets",
+  "region": "US",
+  "followers": 7310,
+  "audience": {
+   "top_age": "18-24",
+   "female_ratio": 0.61
+  },
+  "authenticity": 0.86,
+  "brand_deals_90d": 0,
+  "verified": false,
+  "bio": "pets content creator based in US | collabs via email"
+ }
+]

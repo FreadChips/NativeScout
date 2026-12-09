@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NativeScout · 达人原生素材 Agentic 搜索</title>
+<style>
+:root{
+  color-scheme: light;
+  --page:#f5f6f8; --surface:#ffffff; --surface-2:#f9fafb; --line:#e6e8ec; --line-2:#d5d9e0;
+  --ink:#191919; --ink-2:#5f6672; --ink-3:#8b919c;
+  --accent:#257de0; --accent-soft:#e8f1fc; --accent-ink:#1b64be;
+  --good:#0aac23; --good-soft:#e7f7ea; --good-ink:#006c10;
+  --warn:#c77700; --warn-soft:#fff4e0;
+  --bad:#dc3c3d; --bad-soft:#fdecec;
+  --series:#257de0;
+  --seq-100:#cce3fd; --seq-200:#9dc8f7; --seq-300:#6aabf1; --seq-400:#338ced; --seq-500:#2370cd; --seq-600:#1757ac; --seq-700:#0e3d7e;
+  --shadow:0 1px 2px rgba(16,24,40,.06),0 1px 3px rgba(16,24,40,.08);
+  --radius:10px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --page:#0b0b0b; --surface:#191919; --surface-2:#202124; --line:#2c2e33; --line-2:#3a3d44;
+    --ink:#efefef; --ink-2:#a9adb5; --ink-3:#7d828c;
+    --accent:#338ced; --accent-soft:#16263a; --accent-ink:#84b9f3;
+    --good-soft:#12301a; --good-ink:#5fd16f; --warn:#f0a531; --warn-soft:#33270f; --bad-soft:#3a1717;
+    --series:#338ced; --shadow:none;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --page:#0b0b0b; --surface:#191919; --surface-2:#202124; --line:#2c2e33; --line-2:#3a3d44;
+  --ink:#efefef; --ink-2:#a9adb5; --ink-3:#7d828c;
+  --accent:#338ced; --accent-soft:#16263a; --accent-ink:#84b9f3;
+  --good-soft:#12301a; --good-ink:#5fd16f; --warn:#f0a531; --warn-soft:#33270f; --bad-soft:#3a1717;
+  --series:#338ced; --shadow:none;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--page);color:var(--ink);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+button,select,textarea,input{font:inherit;color:inherit}
+.muted{color:var(--ink-2)} .faint{color:var(--ink-3)} .mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12px}
+header.top{display:flex;align-items:center;gap:16px;padding:10px 20px;background:var(--surface);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,#257de0,#00b894);display:grid;place-items:center;color:#fff;font-weight:700}
+.brand b{font-size:16px}.brand span{font-size:12px;color:var(--ink-2)}
+.spacer{flex:1}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;background:var(--surface-2);border:1px solid var(--line);font-size:12px;color:var(--ink-2);white-space:nowrap}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--good)}
+.ctl{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--ink-2)}
+select,.btn{background:var(--surface);border:1px solid var(--line-2);border-radius:8px;padding:5px 10px;cursor:pointer}
+.btn:hover{border-color:var(--accent)} .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.small{padding:2px 8px;font-size:12px}
+nav.tabs{display:flex;gap:2px;padding:0 20px;background:var(--surface);border-bottom:1px solid var(--line)}
+nav.tabs button{border:0;background:none;padding:10px 14px;cursor:pointer;color:var(--ink-2);border-bottom:2px solid transparent}
+nav.tabs button.active{color:var(--accent-ink);border-bottom-color:var(--accent);font-weight:600}
+main{height:calc(100vh - 96px)}
+.tab{display:none;height:100%;overflow:auto}.tab.active{display:block}
+/* ---------------- search layout */
+.search-grid{display:grid;grid-template-columns:310px minmax(340px,1fr) minmax(380px,1.25fr);gap:12px;height:100%;padding:12px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);display:flex;flex-direction:column;min-height:0}
+.panel-h{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);font-weight:600}
+.panel-h .muted{font-weight:400;font-size:12px}
+.scroll{overflow:auto;flex:1;min-height:0}
+#chat-log{padding:12px;display:flex;flex-direction:column;gap:10px}
+.bubble{padding:8px 12px;border-radius:12px;max-width:92%;white-space:pre-wrap;word-break:break-word}
+.bubble.user{align-self:flex-end;background:var(--accent);color:#fff;border-bottom-right-radius:4px}
+.bubble.agent{align-self:flex-start;background:var(--surface-2);border:1px solid var(--line);border-bottom-left-radius:4px}
+.bubble.agent.clarify{border-color:var(--warn);background:var(--warn-soft)}
+.chat-foot{border-top:1px solid var(--line);padding:10px;display:flex;flex-direction:column;gap:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:1px 8px;border-radius:999px;background:var(--surface-2);border:1px solid var(--line);font-size:12px;color:var(--ink-2);white-space:nowrap}
+.chip.ok{background:var(--good-soft);border-color:transparent;color:var(--good-ink)}
+.chip.acc{background:var(--accent-soft);border-color:transparent;color:var(--accent-ink)}
+.chip.warn{background:var(--warn-soft);border-color:transparent;color:var(--warn)}
+.chip.bad{background:var(--bad-soft);border-color:transparent;color:var(--bad)}
+.ex{cursor:pointer;text-align:left;border:1px dashed var(--line-2);background:var(--surface);border-radius:8px;padding:6px 8px;font-size:12px;line-height:1.4}
+.ex:hover{border-color:var(--accent);background:var(--accent-soft)}
+.ex em{font-style:normal;color:var(--accent-ink);margin-right:4px}
+textarea{width:100%;resize:none;border:1px solid var(--line-2);border-radius:8px;padding:8px;background:var(--surface);min-height:58px}
+textarea:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+.row{display:flex;gap:8px;align-items:center}
+/* graph */
+.graph{display:flex;align-items:center;gap:4px;padding:10px 14px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.node{padding:3px 10px;border-radius:999px;border:1px solid var(--line-2);font-size:12px;color:var(--ink-3);background:var(--surface)}
+.node.active{border-color:var(--accent);color:var(--accent-ink);background:var(--accent-soft);animation:pulse 1s infinite}
+.node.done{border-color:transparent;background:var(--good-soft);color:var(--good-ink)}
+.node.skip{opacity:.4;text-decoration:line-through}
+.arrow{color:var(--ink-3);font-size:11px}
+@keyframes pulse{50%{box-shadow:0 0 0 3px var(--accent-soft)}}
+/* trace */
+#trace-log{padding:12px;display:flex;flex-direction:column;gap:10px}
+.ev{border:1px solid var(--line);border-radius:8px;background:var(--surface);overflow:hidden}
+.ev-h{display:flex;align-items:center;gap:8px;padding:6px 10px;background:var(--surface-2);border-bottom:1px solid var(--line);font-size:12px;font-weight:600}
+.ev-h .t{margin-left:auto;font-weight:400;color:var(--ink-3)}
+.ev-b{padding:8px 10px;font-size:13px}
+.ev.intent .ev-h{color:var(--accent-ink)} .ev.critic.pass .ev-h{color:var(--good-ink)} .ev.critic.revise .ev-h{color:var(--warn)}
+.ev.error .ev-h{color:var(--bad)} .ev.compact .ev-h{color:var(--warn)}
+.thought{color:var(--ink-2);margin-bottom:6px}
+.call{border:1px solid var(--line);border-radius:6px;margin-top:6px}
+.call-h{display:flex;align-items:center;gap:6px;padding:4px 8px;cursor:pointer;font-size:12px}
+.call-h b{font-family:ui-monospace,Consolas,monospace;font-size:12px}
+.call-h .res{margin-left:auto;color:var(--ink-2);text-align:right}
+.call pre{margin:0;padding:6px 8px;background:var(--surface-2);border-top:1px solid var(--line);max-height:220px;overflow:auto;font-size:11px;white-space:pre-wrap;display:none}
+.call.open pre{display:block}
+.badge{font-size:11px;padding:0 6px;border-radius:4px;background:var(--surface-2);border:1px solid var(--line);color:var(--ink-2);font-weight:400}
+.badge.err{background:var(--bad-soft);color:var(--bad);border-color:transparent}
+.badge.cache{background:var(--accent-soft);color:var(--accent-ink);border-color:transparent}
+.kv{display:flex;flex-wrap:wrap;gap:4px 6px}
+ol.sq{margin:4px 0 0 18px;padding:0} ol.sq li{font-family:ui-monospace,Consolas,monospace;font-size:12px}
+.stats{display:flex;flex-wrap:wrap;gap:6px;padding:8px 14px;border-top:1px solid var(--line);font-size:12px}
+.empty{padding:28px 16px;text-align:center;color:var(--ink-3)}
+/* results */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:12px;padding:12px}
+.card{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface);display:flex;flex-direction:column}
+.thumb{position:relative;aspect-ratio:9/12;color:#fff;padding:8px;display:flex;flex-direction:column;cursor:pointer}
+.thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,0) 30%,rgba(0,0,0,.55));pointer-events:none}
+.thumb>*{position:relative;z-index:1}
+.thumb-top,.thumb-bottom{display:flex;justify-content:space-between;font-size:11px;font-weight:600}
+.rank{background:rgba(0,0,0,.45);border-radius:4px;padding:0 6px}
+.thumb-emoji{font-size:42px;text-align:center;margin-top:10%}
+.thumb-prod{text-align:center;font-weight:700;font-size:13px;text-shadow:0 1px 2px rgba(0,0,0,.3)}
+.thumb-hook{margin-top:auto;font-size:12px;line-height:1.35;text-shadow:0 1px 3px rgba(0,0,0,.6);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card-b{padding:8px 10px;display:flex;flex-direction:column;gap:6px;flex:1}
+.creator{font-size:13px} .creator b{font-weight:600}
+.meter{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ink-2)}
+.meter .track{flex:1;height:6px;border-radius:3px;background:var(--surface-2);border:1px solid var(--line);overflow:hidden}
+.meter .track i{display:block;height:100%;background:var(--series);border-radius:0 3px 3px 0}
+.reason{font-size:12px;color:var(--ink-2);line-height:1.45}
+.acts{display:flex;gap:4px;margin-top:auto}
+.acts button{flex:1;border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:3px 0;cursor:pointer;font-size:12px}
+.acts button:hover{border-color:var(--accent)}
+.acts button.on{background:var(--accent-soft);border-color:var(--accent)}
+/* generic content pages */
+.page{max-width:1180px;margin:0 auto;padding:18px 20px 40px;display:flex;flex-direction:column;gap:14px}
+.page h2{margin:0;font-size:18px} .page h3{margin:0 0 8px;font-size:14px}
+.cards2{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:14px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow)}
+.box p{margin:4px 0 0;color:var(--ink-2);font-size:12px}
+table{border-collapse:collapse;width:100%;font-size:12.5px}
+th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{color:var(--ink-2);font-weight:600;background:var(--surface-2)} td:first-child,th:first-child{text-align:left}
+td.best{font-weight:700;color:var(--accent-ink)}
+.hbar{display:grid;grid-template-columns:110px 1fr 64px;align-items:center;gap:8px;font-size:12px;margin:4px 0}
+.hbar .track{height:16px;position:relative}
+.hbar .track i{position:absolute;left:0;top:0;bottom:0;max-width:100%;background:var(--series);border-radius:0 4px 4px 0;min-width:2px}
+.hbar .v{text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+.hbar .lab{color:var(--ink-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hbar.hl .lab{color:var(--ink);font-weight:600}
+.funnel .hbar{grid-template-columns:150px 1fr 120px}
+.cols{display:flex;align-items:flex-end;gap:2px;height:140px;padding:6px 0 0;border-bottom:1px solid var(--line)}
+.cols div{flex:1;background:var(--series);border-radius:4px 4px 0 0;min-height:1px}
+.cols-x{display:flex;gap:2px;font-size:11px;color:var(--ink-3)} .cols-x span{flex:1;text-align:center}
+.heat td{text-align:center;font-variant-numeric:tabular-nums;border:2px solid var(--surface);padding:4px 6px}
+.heat td:first-child{text-align:left;max-width:280px;overflow:hidden;text-overflow:ellipsis}
+.legend{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--ink-2);margin-top:8px}
+.legend span.sw{width:22px;height:10px;border-radius:2px;display:inline-block}
+.seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line-2);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--surface);padding:4px 10px;cursor:pointer;font-size:12px;border-right:1px solid var(--line);white-space:nowrap}
+.seg button:last-child{border-right:0} .seg button.on{background:var(--accent-soft);color:var(--accent-ink);font-weight:600}
+/* arch */
+.arch{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;align-items:stretch}
+.arch .stage{border:1px solid var(--line-2);border-radius:10px;padding:10px;background:var(--surface-2)}
+.arch .stage b{display:block;margin-bottom:4px}
+.arch .stage small{color:var(--ink-2);display:block;line-height:1.5}
+.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px}
+.flow .n{border:1px solid var(--accent);color:var(--accent-ink);background:var(--accent-soft);border-radius:8px;padding:6px 10px}
+.flow .a{color:var(--ink-3)}
+/* modal, tip, toast */
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;z-index:50;padding:16px}
+.modal.hidden{display:none}
+.modal-b{background:var(--surface);border-radius:12px;max-width:820px;width:100%;max-height:88vh;overflow:auto;padding:18px;position:relative}
+.modal-b .x{position:absolute;right:12px;top:10px;border:0;background:none;font-size:20px;cursor:pointer;color:var(--ink-2)}
+.frames li{margin:2px 0;font-size:12.5px}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--surface);font-size:12px;padding:5px 8px;border-radius:6px;z-index:60;opacity:0;transition:opacity .08s;max-width:320px;white-space:pre-line}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--surface);padding:8px 14px;border-radius:8px;font-size:13px;z-index:70;opacity:0;transition:opacity .2s}
+@media (max-width:1100px){.search-grid{grid-template-columns:1fr;height:auto}.panel{max-height:none}.scroll{max-height:70vh}main{height:auto}.arch{grid-template-columns:1fr}}
+@media (max-width:640px){header.top{flex-wrap:wrap;padding:10px 16px}nav.tabs{overflow-x:auto;padding:0 8px}.page{padding:14px 16px 30px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="logo">N</div><div><b>NativeScout</b><br><span>达人原生素材 Agentic 搜索 · Demo</span></div></div>
+  <div class="spacer"></div>
+  <span class="pill" id="pill-llm"><i></i>LLM …</span>
+  <span class="pill" id="pill-lib">素材库 …</span>
+  <label class="ctl">Harness 变体 <select id="variant"></select></label>
+  <label class="ctl" data-tip="Mock 模式几十毫秒就跑完；打开后按节奏回放事件流，方便观察每一步（不影响 Agent 本身）"><input type="checkbox" id="pace" checked> 回放节奏</label>
+</header>
+<nav class="tabs">
+  <button data-tab="search" class="active">🔍 Agent 搜索</button>
+  <button data-tab="mining">⛏ 内容挖掘</button>
+  <button data-tab="eval">📊 评测看板</button>
+  <button data-tab="memory">🧠 记忆 & 可观测性</button>
+  <button data-tab="arch">🧩 架构 & 考察点</button>
+</nav>
+<main>
+<section class="tab active" id="tab-search">
+  <div class="search-grid">
+    <div class="panel">
+      <div class="panel-h">广告主对话 <span class="muted" id="session-label"></span><span class="spacer"></span><button class="btn small" id="new-session">新会话</button></div>
+      <div class="scroll"><div id="chat-log"><div class="bubble agent">你好！描述你要投放的产品、目标市场和想要的内容形式，我会从达人原生内容里帮你找到适合投放的素材。中英文都可以。</div></div></div>
+      <div class="chat-foot">
+        <div class="chips" id="followups"></div>
+        <form id="ask" class="row" style="align-items:stretch">
+          <textarea id="q" placeholder="例如：东南亚市场的弹力带健身教程，适合投放"></textarea>
+          <button class="btn primary" type="submit">发送</button>
+        </form>
+        <div style="display:flex;flex-direction:column;gap:6px" id="examples"></div>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="panel-h">Agent 执行轨迹 <span class="muted">意图 → 规划 → ReAct 工具循环 → 评审 → 汇总</span></div>
+      <div class="graph" id="graph"></div>
+      <div class="scroll"><div id="trace-log"><div class="empty">发送一个需求，这里会实时展示 Agent 的每一步：<br>结构化意图、子查询规划、并行工具调用、评审打回与修正。</div></div></div>
+      <div class="stats" id="run-stats"></div>
+    </div>
+    <div class="panel">
+      <div class="panel-h">推荐素材 <span class="muted" id="result-head"></span></div>
+      <div class="scroll"><div id="results" class="grid"></div><div class="empty" id="results-empty">还没有结果</div></div>
+    </div>
+  </div>
+</section>
+<section class="tab" id="tab-mining"><div class="page" id="mining"></div></section>
+<section class="tab" id="tab-eval"><div class="page" id="eval"></div></section>
+<section class="tab" id="tab-memory"><div class="page" id="memory"></div></section>
+<section class="tab" id="tab-arch"><div class="page" id="arch"></div></section>
+</main>
+<div class="modal hidden" id="modal"><div class="modal-b"><button class="x" id="modal-x">×</button><div id="modal-c"></div></div></div>
+<div class="tip" id="tip"></div>
+<div class="toast" id="toast"></div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmtN = n => n >= 1e6 ? (n/1e6).toFixed(1)+"M" : n >= 1e3 ? (n/1e3).toFixed(n>=1e4?0:1)+"K" : String(n);
+const pct = x => (x*100).toFixed(1)+"%";
+const FMT = {unboxing:"开箱",review:"测评",tutorial:"教程",before_after:"前后对比",grwm:"GRWM",vlog:"Vlog",skit:"短剧",comparison:"对比测评",haul:"合集",recipe:"食谱",asmr:"ASMR"};
+const HOOK = {question:"提问式",bold_claim:"强断言",pov:"POV",problem_solution:"痛点-解决",listicle:"清单体",visual_reveal:"视觉悬念",trend_audio:"热门音乐"};
+const CAT = {beauty:["💄","#f06292","#7b1fa2"],fashion:["👟","#5c6bc0","#26a69a"],food:["🍜","#ff8a65","#d84315"],fitness:["🏋️","#26a69a","#00695c"],tech:["🎧","#42a5f5","#283593"],home:["🏠","#a1887f","#5d4037"],pets:["🐾","#ffb74d","#ef6c00"],outdoor:["⛺","#66bb6a","#1b5e20"],gaming:["🎮","#7e57c2","#311b92"]};
+const TOOL = {search_creatives:"检索素材",get_creative_detail:"素材详情",get_creator_profile:"达人画像",check_brand_safety:"品牌安全深检",analyze_trends:"趋势分析",rerank_candidates:"精排",load_skill:"加载技能",submit_results:"提交结果"};
+const NODE = {intent:"意图理解",plan:"任务规划",search:"ReAct 检索",critic:"评审",finalize:"汇总"};
+const RISK = {none:"无风险",low:"低风险",medium:"中风险",high:"高风险"};
+let INFO = null, SID = null, RUNNING = false, LAST_ITEMS = [];
+
+async function api(path, opts={}) {
+  const r = await fetch(path, {headers:{"Content-Type":"application/json"}, ...opts});
+  if (!r.ok) throw new Error((await r.text()) || r.status);
+  return r.json();
+}
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.style.opacity=1; clearTimeout(t._h); t._h=setTimeout(()=>t.style.opacity=0,1600); }
+
+/* ---------- tooltip layer (hover on any [data-tip]) */
+document.addEventListener("mousemove", e => {
+  const el = e.target.closest("[data-tip]"); const tip = $("#tip");
+  if (!el) { tip.style.opacity = 0; return; }
+  tip.textContent = el.dataset.tip; tip.style.opacity = 1;
+  const x = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8), y = Math.min(e.clientY + 14, innerHeight - tip.offsetHeight - 8);
+  tip.style.left = x + "px"; tip.style.top = y + "px";
+});
+
+/* ---------- tabs */
+document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav.tabs button").forEach(x => x.classList.toggle("active", x === b));
+  document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t.id === "tab-" + b.dataset.tab));
+  ({mining: loadMining, eval: loadEval, memory: loadMemory, arch: renderArch})[b.dataset.tab]?.();
+});
+
+/* ---------- init */
+async function init() {
+  INFO = await api("/api/info");
+  $("#pill-llm").innerHTML = `<i style="background:${INFO.llm.provider==="mock"?"var(--warn)":"var(--good)"}"></i>${INFO.llm.provider==="mock"?"Mock 策略模型（离线）":"Claude · "+esc(INFO.llm.model)}`;
+  $("#pill-llm").dataset.tip = INFO.llm.provider==="mock" ? "未检测到 Claude 凭证，使用确定性 Mock 策略模型。\n设置 ADAGENT_LLM=anthropic 并完成 ant auth login（或 ANTHROPIC_API_KEY）即可切换到 Claude。" : "调用真实 Claude 模型";
+  $("#pill-lib").textContent = `素材库 ${INFO.library_size} 条`;
+  $("#variant").innerHTML = INFO.variants.map(v => `<option value="${v}">${v}</option>`).join("");
+  $("#pace").checked = INFO.llm.provider === "mock";
+  $("#examples").innerHTML = '<div class="faint" style="font-size:12px">试试这些：</div>' + INFO.examples.map(e => `<button class="ex" data-q="${esc(e.q)}"><em>${esc(e.tag)}</em>${esc(e.q)}</button>`).join("");
+  $("#examples").onclick = e => { const b = e.target.closest(".ex"); if (b) send(b.dataset.q); };
+  renderGraph(INFO.graph.nodes, {});
+}
+function renderGraph(nodes, state) {
+  $("#graph").innerHTML = nodes.map((n, i) => `${i ? '<span class="arrow">→</span>' : ""}<span class="node ${state[n]||""}" data-node="${n}">${NODE[n]||n}</span>`).join("");
+}
+function setNode(n, cls) { const el = document.querySelector(`.node[data-node="${n}"]`); if (el) { el.classList.remove("active","done"); el.classList.add(cls); } }
+
+/* ---------- chat */
+$("#ask").onsubmit = e => { e.preventDefault(); const q = $("#q").value.trim(); if (q) send(q); };
+$("#q").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); $("#ask").requestSubmit(); } });
+$("#new-session").onclick = async () => {
+  if (SID) await api("/api/session/reset", {method:"POST", body: JSON.stringify({session_id: SID})});
+  SID = null; $("#session-label").textContent = ""; $("#followups").innerHTML = "";
+  $("#chat-log").innerHTML = '<div class="bubble agent">新会话已开始。</div>';
+};
+function bubble(text, cls) { const d = document.createElement("div"); d.className = "bubble " + cls; d.textContent = text; $("#chat-log").appendChild(d); d.scrollIntoView({block:"end"}); }
+
+/* ---------- run + SSE */
+let traceCalls = {};
+async function send(q) {
+  if (RUNNING) return toast("上一个请求还在执行");
+  RUNNING = true; $("#q").value = ""; bubble(q, "user");
+  $("#trace-log").innerHTML = ""; $("#run-stats").innerHTML = ""; traceCalls = {};
+  const res = await fetch("/api/search", {method:"POST", headers:{"Content-Type":"application/json"},
+    body: JSON.stringify({query:q, session_id:SID, variant:$("#variant").value, pace_ms: $("#pace").checked ? 260 : 0})});
+  const reader = res.body.getReader(), dec = new TextDecoder(); let buf = "";
+  try {
+    while (true) {
+      const {value, done} = await reader.read(); if (done) break;
+      buf += dec.decode(value, {stream:true}); let i;
+      while ((i = buf.indexOf("\n\n")) >= 0) {
+        const chunk = buf.slice(0, i); buf = buf.slice(i + 2);
+        const line = chunk.split("\n").find(l => l.startsWith("data: "));
+        if (line) handle(JSON.parse(line.slice(6)));
+      }
+    }
+  } catch (err) { addEv("error", "连接中断", esc(err.message)); }
+  RUNNING = false;
+}
+function addEv(cls, title, body, t) {
+  const d = document.createElement("div"); d.className = "ev " + cls;
+  d.innerHTML = `<div class="ev-h">${title}<span class="t">${t != null ? t.toFixed(0)+" ms" : ""}</span></div><div class="ev-b">${body}</div>`;
+  $("#trace-log").appendChild(d); d.scrollIntoView({block:"nearest"}); return d;
+}
+function briefChips(b) {
+  const out = [];
+  if (b.intent_type && b.intent_type !== "search") out.push(`<span class="chip warn">${b.intent_type === "refine" ? "追问·增量修改" : "趋势洞察"}</span>`);
+  if (b.category) out.push(`<span class="chip acc">品类 ${esc(b.category)}</span>`);
+  if (b.product) out.push(`<span class="chip acc">产品 ${esc(b.product)}</span>`);
+  (b.formats||[]).forEach(f => out.push(`<span class="chip">形式 ${FMT[f]||f}</span>`));
+  if ((b.regions||[]).length) out.push(`<span class="chip">市场 ${b.regions.join("/")}</span>`);
+  if (b.min_followers || b.max_followers) out.push(`<span class="chip">粉丝 ${b.min_followers?fmtN(b.min_followers):"0"}–${b.max_followers?fmtN(b.max_followers):"∞"}</span>`);
+  if (b.product_visible) out.push('<span class="chip">产品露出</span>');
+  if (b.has_cta) out.push('<span class="chip">需 CTA</span>');
+  if (b.prefer_authentic) out.push('<span class="chip">真实感优先</span>');
+  if (b.exclude_sponsored) out.push('<span class="chip">排除商单</span>');
+  out.push(`<span class="chip">安全 ${b.risk_tolerance}</span>`, `<span class="chip">k=${b.k}</span>`);
+  return `<div class="kv">${out.join("")}</div>`;
+}
+function argSummary(name, a) {
+  if (name === "search_creatives") return `"${esc(a.query)}"` + (a.filters ? ` · ${Object.keys(a.filters).length} 个过滤条件` : "");
+  if (a.ids) return `${a.ids.length} 条`;
+  if (a.handles) return `${a.handles.length} 位达人`;
+  if (a.name) return esc(a.name);
+  if (a.items) return `${a.items.length} 条`;
+  if (a.category) return esc(a.category);
+  return "";
+}
+function handle(ev) {
+  switch (ev.type) {
+    case "session": SID = ev.session_id; $("#session-label").textContent = "会话 " + SID.slice(0,6); break;
+    case "run_start": renderGraph(ev.graph.nodes, {}); addEv("", "▶ 开始运行", `<span class="muted">Harness 变体 <b>${esc(ev.config.name)}</b> · ${esc(ev.llm.provider)}/${esc(ev.llm.model)} · 检索模式 ${ev.config.retrieval_mode}${ev.session_turns ? ` · 会话第 ${ev.session_turns+1} 轮` : ""}</span>`, ev.t_ms); break;
+    case "node_start": setNode(ev.node, "active"); break;
+    case "node_end": setNode(ev.node, "done"); break;
+    case "intent": addEv("intent", "① 意图理解 → 结构化 Brief" + (ev.degraded ? ' <span class="badge err">已降级为规则解析</span>' : ""),
+        briefChips(ev.brief) + (ev.fixes?.length ? `<div class="faint" style="margin-top:4px">Harness 修正：${esc(ev.fixes.join("；"))}</div>` : "")
+        + (ev.refine_excludes ? `<div class="faint" style="margin-top:4px">追问：强制排除已展示的 ${ev.refine_excludes} 条</div>` : ""), ev.t_ms); break;
+    case "clarify": bubble(ev.question, "agent clarify"); addEv("compact", "需要澄清", esc(ev.question), ev.t_ms); break;
+    case "plan": addEv("", "② 任务规划 → 子查询", `<div class="muted">${esc(ev.strategy)}</div><ol class="sq">${(ev.subqueries||[]).map(q => `<li>${esc(q)}</li>`).join("")}</ol>`
+        + `<div class="kv" style="margin-top:6px"><span class="chip" data-tip="硬过滤后剩余候选数（规划前的廉价探测）。小空间只做聚焦查询，避免扩展查询引入干扰项。">搜索空间 ${ev.search_space ?? "-"}</span>${(ev.skills||[]).map(s => `<span class="chip ok">技能 ${esc(s)}</span>`).join("")}</div>`, ev.t_ms); break;
+    case "llm_step": {
+      const calls = ev.tool_calls.map(c => `<div class="call" id="call-${esc(c.id)}"><div class="call-h"><span class="badge">${TOOL[c.name]||c.name}</span><b>${esc(c.name)}</b><span class="muted">${argSummary(c.name, c.input)}</span><span class="res">…</span></div><pre>${esc(JSON.stringify(c.input, null, 1))}</pre></div>`).join("");
+      const par = ev.tool_calls.length > 1 ? ` <span class="badge cache">并行 ×${ev.tool_calls.length}</span>` : "";
+      const d = addEv("", `③ ReAct Step ${ev.step}${par}`, `<div class="thought">💭 ${esc(ev.thought)}</div>${calls}`, ev.t_ms);
+      d.querySelectorAll(".call-h").forEach(h => h.onclick = () => h.parentElement.classList.toggle("open"));
+      break; }
+    case "tool_result": {
+      const el = document.getElementById("call-" + ev.call_id); if (!el) break;
+      el.querySelector(".res").innerHTML = `${ev.is_error ? '<span class="badge err">error</span> ' : ""}${ev.cached ? '<span class="badge cache">cache</span> ' : ""}${esc(ev.preview)} <span class="faint">${ev.latency_ms}ms</span>`;
+      break; }
+    case "context_compacted": addEv("compact", "上下文压缩", `估算 ${ev.estimated_tokens} tokens 超出预算 ${ev.budget}：工作记忆摘要成一条消息，开启新 episode（保留 ${ev.kept_candidates} 条候选）`, ev.t_ms); break;
+    case "critic": {
+      const rej = Object.entries(ev.rejected||{});
+      const body = ev.verdict === "pass" ? `<span class="chip ok">✓ 通过</span> <span class="muted">${esc(ev.soft_feedback)}</span>${ev.weak?.length ? `<div class="faint">弱匹配：${ev.weak.join(", ")}</div>` : ""}`
+        : `<span class="chip warn">↺ 打回重搜</span>${ev.shortfall ? ` <span class="muted">缺 ${ev.shortfall} 条</span>` : ""}<ul style="margin:6px 0 0 16px;padding:0">${rej.map(([id, rs]) => `<li><span class="mono">${esc(id)}</span> — ${esc(rs.join("; "))}</li>`).join("")}</ul>`;
+      addEv("critic " + ev.verdict, `④ 评审（第 ${ev.round} 轮）· 代码硬校验 + LLM 软评审`, body, ev.t_ms); break; }
+    case "error": addEv("error", "错误", esc(ev.message), ev.t_ms); break;
+    case "result": onResult(ev.result); break;
+  }
+}
+function onResult(r) {
+  const s = r.stats;
+  $("#run-stats").innerHTML = [`⏱ ${s.latency_ms} ms`, `LLM ${s.llm_calls} 次`, `工具 ${s.tool_calls} 次${s.tool_errors?`（${s.tool_errors} 失败）`:""}`,
+    `ReAct ${s.react_steps} 步`, `评审 ${s.critic_rounds} 轮`, `工作集 ${s.working_set}`,
+    `tokens ${fmtN(s.usage.input_tokens)} in / ${fmtN(s.usage.output_tokens)} out${s.usage.estimated?"（估算）":""}`,
+    s.usage.cache_read_tokens ? `cache 命中 ${fmtN(s.usage.cache_read_tokens)}` : ""].filter(Boolean).map(x => `<span class="chip">${x}</span>`).join("");
+  (r.warnings||[]).forEach(w => addEv("compact", "Harness 提示", esc(w)));
+  if (r.status === "clarify") { $("#followups").innerHTML = ""; return; }
+  LAST_ITEMS = r.items; renderResults(r.items);
+  $("#result-head").textContent = r.items.length ? `${r.items.length} 条 · ${r.config}` : "";
+  bubble(r.summary || (r.items.length ? `找到 ${r.items.length} 条素材。` : "没有找到满足全部硬约束的素材，可以放宽市场或粉丝区间试试。"), "agent");
+  $("#followups").innerHTML = INFO.followups.map(f => `<button class="chip" style="cursor:pointer" data-f="${esc(f)}">↪ ${esc(f)}</button>`).join("");
+  $("#followups").onclick = e => { const b = e.target.closest("[data-f]"); if (b) send(b.dataset.f); };
+}
+function thumb(it) {
+  const [emo, c1, c2] = CAT[it.tags.category] || ["🎬", "#888", "#444"];
+  const hook = it.transcript.split(/(?<=[.?!])\s/)[0];
+  const dur = `0:${String(it.duration_sec).padStart(2, "0")}`;
+  return `<div class="thumb" data-detail="${it.id}" style="background:linear-gradient(160deg,${c1},${c2})">
+    <div class="thumb-top"><span class="rank">#${it.rank ?? ""}</span><span>${dur}</span></div>
+    <div class="thumb-emoji">${emo}</div><div class="thumb-prod">${esc(it.tags.product.replace(/_/g, " "))}</div>
+    <div class="thumb-hook">“${esc(hook)}”</div>
+    <div class="thumb-bottom" style="margin-top:6px"><span>▶ ${fmtN(it.stats.views)}</span><span>♥ ${fmtN(it.stats.likes)}</span></div></div>`;
+}
+function renderResults(items) {
+  $("#results-empty").style.display = items.length ? "none" : "block";
+  $("#results").innerHTML = items.map(it => {
+    const t = it.tags, c = it.creator;
+    const chips = [t.format ? `<span class="chip">${FMT[t.format]}</span>` : '<span class="chip">形式未识别</span>',
+      t.hook ? `<span class="chip">${HOOK[t.hook]}</span>` : "", t.product_visible ? '<span class="chip ok">产品露出</span>' : "",
+      t.has_cta ? '<span class="chip">CTA</span>' : "", t.sponsored ? '<span class="chip warn">#ad</span>' : "",
+      it.deep_safety ? `<span class="chip ok" data-tip="已通过多模态深度品牌安全检查">安全✓</span>` : ""].join("");
+    return `<div class="card">${thumb(it)}<div class="card-b">
+      <div class="creator"><b>${esc(c.handle)}</b> <span class="muted">${c.region} · ${fmtN(c.followers)} 粉 · ${c.tier}</span></div>
+      <div class="chips">${chips}</div>
+      <div class="meter" data-tip="投放价值分（可解释打分卡，点详情看拆解）"><span>广告分</span><span class="track"><i style="width:${it.ad_score}%"></i></span><b>${it.ad_score.toFixed(0)}</b></div>
+      <div class="reason">${esc(it.reason)}</div>
+      <div class="acts"><button data-act="like" data-id="${it.id}" data-tip="写入长期记忆：之后对这位达人/这种形式加分">👍</button><button data-act="dislike" data-id="${it.id}" data-tip="之后不再出现这条">👎</button><button data-act="block_creator" data-id="${it.id}" data-tip="工具层强制屏蔽这位达人">屏蔽</button><button data-detail="${it.id}">详情</button></div>
+    </div></div>`;
+  }).join("");
+}
+$("#results").onclick = async e => {
+  const d = e.target.closest("[data-detail]"); if (d) return showDetail(d.dataset.detail);
+  const b = e.target.closest("[data-act]"); if (!b) return;
+  await api("/api/feedback", {method:"POST", body: JSON.stringify({creative_id: b.dataset.id, action: b.dataset.act})});
+  b.classList.add("on"); toast({like:"已记录偏好（长期记忆）", dislike:"已记录：不再推荐这条", block_creator:"已屏蔽该达人（工具层强制生效）"}[b.dataset.act]);
+};
+function showDetail(id) {
+  const it = LAST_ITEMS.find(x => x.id === id); if (!it) return;
+  const W = {engagement:22,reach:10,completion:16,hook:12,format_fit:12,visibility:10,cta:6,authenticity:8,recency:4};
+  const NAMES = {engagement:"互动质量(品类内百分位)",reach:"破圈能力(播放/粉丝)",completion:"完播率",hook:"钩子强度",format_fit:"形式-转化匹配",visibility:"产品露出",cta:"行动号召",authenticity:"达人真实度",recency:"时效",sponsored_penalty:"已是商单(扣分)"};
+  const bd = Object.entries(it.score_breakdown).map(([k, v]) => `<div class="hbar"><span class="lab">${NAMES[k]||k}</span><span class="track" data-tip="${v} / ${W[k]||"-"} 分"><i style="width:${W[k] ? Math.max(0, v)/W[k]*100 : 0}%"></i></span><span class="v">${v}${W[k] ? " / "+W[k] : ""}</span></div>`).join("");
+  const ds = it.deep_safety;
+  $("#modal-c").innerHTML = `<h3 style="margin:0 0 4px">${esc(it.creator.handle)} · <span class="mono">${it.id}</span></h3>
+    <div class="muted">${it.creator.region} · ${fmtN(it.creator.followers)} 粉 · 真实度 ${it.creator.authenticity} · 近 90 天商单 ${it.creator.brand_deals_90d} · 受众 ${it.creator.audience.top_age} / 女性 ${pct(it.creator.audience.female_ratio)}</div>
+    <div class="cards2" style="margin-top:12px">
+      <div><h3>文案</h3><div>${esc(it.caption)}</div><h3 style="margin-top:12px">ASR 转写</h3><div class="muted">${esc(it.transcript)}</div>
+        <h3 style="margin-top:12px">关键帧（VLM 描述 + OCR）</h3><ol class="frames">${it.frames.map(f => `<li>${esc(f)}</li>`).join("")}</ol></div>
+      <div><h3>投放价值分 ${it.ad_score} · 拆解</h3>${bd}
+        <h3 style="margin-top:12px">数据</h3><div class="kv">${["views","likes","comments","shares","saves"].map(k => `<span class="chip">${k} ${fmtN(it.stats[k])}</span>`).join("")}<span class="chip">完播 ${pct(it.stats.completion_rate)}</span><span class="chip">${it.duration_sec}s</span></div>
+        <h3 style="margin-top:12px">品牌安全</h3><div class="kv"><span class="chip">入库快检：${RISK[it.safety.tier]}</span>${ds ? `<span class="chip ${ds.pass?"ok":"bad"}">深检：${RISK[ds.tier]} ${ds.issues.join(",")}</span>` : '<span class="chip">深检：由评审节点完成</span>'}</div>
+        <h3 style="margin-top:12px">推荐理由</h3><div class="muted">${esc(it.reason)}</div></div></div>`;
+  $("#modal").classList.remove("hidden");
+}
+$("#modal-x").onclick = () => $("#modal").classList.add("hidden");
+$("#modal").onclick = e => { if (e.target.id === "modal") $("#modal").classList.add("hidden"); };
+
+/* ---------- charts helpers (single series → no legend box; values in text ink; hover tooltips) */
+function hbars(rows, {max, fmt = v => v, hl} = {}) {
+  const m = max ?? Math.max(...rows.map(r => r.v), 1e-9);
+  return rows.map(r => `<div class="hbar ${hl && hl(r) ? "hl" : ""}"><span class="lab" title="${esc(r.label)}">${esc(r.label)}</span><span class="track" data-tip="${esc(r.tip ?? (r.label + "：" + fmt(r.v)))}"><i style="width:${Math.max(0, r.v)/m*100}%"></i></span><span class="v">${fmt(r.v)}</span></div>`).join("");
+}
+function distBars(obj, labels = {}) {
+  const rows = Object.entries(obj).map(([k, v]) => ({label: labels[k] || k, v})).sort((a, b) => b.v - a.v);
+  return hbars(rows, {fmt: v => v});
+}
+
+/* ---------- mining tab */
+async function loadMining() {
+  const r = await api("/api/mining"); if (!r.stages) { $("#mining").innerHTML = '<div class="empty">还没有挖掘报告：运行 python -m adagent.mining.pipeline</div>'; return; }
+  const ea = r.extraction_accuracy, se = r.safety_eval, dd = r.dedup_eval;
+  const NAMES = {prefilter:"① 预过滤", dedup:"② 近重复去重", perception:"③ 多模态感知", extraction:"④ 标签抽取", brand_safety_fast:"⑤ 品牌安全快检", ad_scoring:"⑥ 投放价值打分", value_gate:"⑦ 价值门槛"};
+  const hist = r.distributions.ad_score_hist, hk = Object.keys(hist).map(Number).sort((a,b)=>a-b), hmax = Math.max(...Object.values(hist));
+  $("#mining").innerHTML = `<h2>原生内容挖掘链路 <span class="muted" style="font-size:13px;font-weight:400">${r.totals.raw_posts} 条原始内容 → ${r.totals.library} 条可投放素材 · 全链路 ${r.totals.total_ms} ms</span></h2>
+  <div class="box funnel"><h3>漏斗（便宜的步骤在前、处理全量；贵的步骤在后、只处理幸存者）</h3>
+    ${hbars(r.stages.map(s => ({label: NAMES[s.name] || s.name, v: s.output, tip: `${NAMES[s.name]}\n输入 ${s.input} → 输出 ${s.output}（丢弃 ${s.dropped}）\n耗时 ${s.ms} ms${s.rule ? "\n规则：" + s.rule : ""}${s.method ? "\n方法：" + s.method : ""}`})), {max: r.totals.raw_posts, fmt: v => v})}
+    <p>悬停查看每个阶段的输入/输出、耗时与规则。高风险内容在快检阶段直接拦截；中风险入库打标，由检索侧按广告主容忍度过滤。</p></div>
+  <div class="cards2">
+    <div class="box"><h3>标签抽取准确率（对照合成数据真值）</h3>
+      <table><tr><th>字段</th><th>指标</th><th>值</th></tr>
+      ${["product","format","hook"].map(f => `<tr><td>${f}</td><td>accuracy</td><td>${pct(ea[f].accuracy)}</td></tr>`).join("")}
+      ${["product_visible","has_cta","sponsored"].map(f => `<tr><td>${f}</td><td>F1（P ${pct(ea[f].precision)} / R ${pct(ea[f].recall)}）</td><td>${pct(ea[f].f1)}</td></tr>`).join("")}</table>
+      <p>约 20% 的内容不会用关键词「说出」自己的形式，只能从画面理解 → 规则抽取的 format 准确率有上限。${r.llm_vs_rules ? `已对 ${r.llm_vs_rules.n} 条抽样做 LLM 抽取对比（${esc(r.llm_vs_rules.provider)}）。` : "接入 Claude 后用 <span class='mono'>--llm-sample 50</span> 可对比 LLM 与规则。"}</p></div>
+    <div class="box"><h3>品牌安全：两级级联的召回</h3>
+      ${hbars([{label:"入库快检（文本）", v: se.fast_text_only.recall}, {label:"检索深检（多模态）", v: se.deep_multimodal.recall}], {max: 1, fmt: pct})}
+      <p>快检只看文案 + ASR，便宜、跑全量，但看不到贴纸和画面里的违规（召回 ${pct(se.fast_text_only.recall)}）；深检看关键帧描述 + OCR，只对最终短名单运行。评测里去掉深检（no_critic 变体）违规率明显上升。</p>
+      <h3 style="margin-top:12px">搬运去重（SimHash + 4 段 LSH）</h3><div class="kv"><span class="chip">Precision ${pct(dd.precision)}</span><span class="chip">Recall ${pct(dd.recall)}</span><span class="chip">样本 ${dd.support}</span></div></div>
+  </div>
+  <div class="cards2">
+    <div class="box"><h3>素材库 · 内容形式分布</h3>${distBars(r.distributions.format, {...FMT, "": "未识别"})}</div>
+    <div class="box"><h3>素材库 · 钩子类型分布</h3>${distBars(r.distributions.hook, {...HOOK, unknown:"未识别"})}</div>
+    <div class="box"><h3>投放价值分分布</h3><div class="cols">${hk.map(k => `<div style="height:${hist[k]/hmax*100}%" data-tip="${k}–${k+9} 分：${hist[k]} 条"></div>`).join("")}</div><div class="cols-x">${hk.map(k => `<span>${k}</span>`).join("")}</div><p>门槛 35 分以下不入库。</p></div>
+    <div class="box"><h3>素材库 · 品类分布</h3>${distBars(r.distributions.category)}</div>
+  </div>`;
+}
+
+/* ---------- eval tab */
+let EVAL = null, EVAL_METRIC = "ndcg@k";
+const METRICS = {"ndcg@k":["nDCG@8",1,pct,"nDCG"],"recall@k":["Recall@8",1,pct,"Recall"],"precision@k":["Precision@8",1,pct,"Precision"],"value@k":["Value@8（真实创意质量）",1,v=>v.toFixed(3),"Value"],"violation_rate":["违规率（越低越好）",null,pct,"违规率"],"avg_llm_calls":["平均 LLM 调用次数",null,v=>v.toFixed(1),"LLM 调用"],"latency_p50_ms":["P50 延迟 ms",null,v=>v.toFixed(0),"延迟"]};
+async function loadEval(force) {
+  EVAL = force ? await api("/api/eval/run", {method:"POST"}) : await api("/api/eval");
+  renderEval();
+}
+function seqColor(v) { const steps = ["--seq-100","--seq-200","--seq-300","--seq-400","--seq-500","--seq-600","--seq-700"]; const i = Math.max(0, Math.min(6, Math.floor((v - 0.4) / 0.6 * 7))); return [`var(${steps[i]})`, i >= 4 ? "#fff" : "var(--ink)"]; }
+function renderEval() {
+  const L = EVAL.latest; if (!L) { $("#eval").innerHTML = '<div class="empty">还没有评测报告：运行 python -m adagent.harness.runner</div>'; return; }
+  const V = L.variants, cols = [["precision@k","P@8"],["recall@k","R@8"],["ndcg@k","nDCG@8"],["value@k","Value@8"],["violation_rate","违规率"],["creator_diversity","多样性"],["success","成功率"],["clarify_accuracy","澄清准确率"],["avg_llm_calls","LLM 调用"],["avg_tool_calls","工具调用"],["avg_critic_rounds","评审轮次"],["latency_p50_ms","P50 ms"]];
+  const lowerBetter = new Set(["violation_rate","avg_llm_calls","avg_tool_calls","latency_p50_ms","avg_critic_rounds"]);
+  const best = {}; cols.forEach(([k]) => { const vals = V.map(v => v.summary[k]); best[k] = lowerBetter.has(k) ? Math.min(...vals) : Math.max(...vals); });
+  const fmtCell = (k, v) => ["avg_llm_calls","avg_tool_calls","avg_critic_rounds"].includes(k) ? v.toFixed(2) : k === "latency_p50_ms" ? v.toFixed(0) : k === "value@k" ? v.toFixed(3) : pct(v);
+  const m = METRICS[EVAL_METRIC];
+  const qrows = V[0].per_query.map((q, qi) => `<tr><td title="${esc(q.query)}">${q.id} ${esc(q.query.slice(0, 26))}</td>${V.map(v => { const r = v.per_query[qi];
+      if (!r.metrics) return `<td data-tip="澄清类查询：${r.clarify_correct ? "正确地追问了" : "没有追问"}">${r.clarify_correct ? "澄清✓" : "澄清✗"}</td>`;
+      const [bg, fg] = seqColor(r.metrics["ndcg@k"]); const vio = r.violations && Object.keys(r.violations).length;
+      return `<td style="background:${bg};color:${fg}" data-tip="${esc(v.variant)} · ${q.id}\nnDCG ${r.metrics["ndcg@k"].toFixed(3)} · R@8 ${r.metrics["recall@k"].toFixed(2)} · Value ${r.metrics["value@k"].toFixed(2)}${vio ? `\n⚠ ${vio} 条违规：` + Object.values(r.violations).flat().join(", ") : ""}\n评审轮次 ${r.critic_rounds}">${r.metrics["ndcg@k"].toFixed(2)}${vio ? " ⚠" : ""}</td>`; }).join("")}</tr>`).join("");
+  const hist = EVAL.history.map(h => `<tr><td>${esc(h.name)}</td><td>${h.full ? h.full["recall@k"].toFixed(3) : "-"}</td><td>${h.full ? h.full["ndcg@k"].toFixed(3) : "-"}</td><td>${h.full?.["value@k"] != null ? h.full["value@k"].toFixed(3) : "-"}</td><td>${h.no_planner ? h.no_planner["ndcg@k"].toFixed(3) : "-"}</td><td>${h.full ? h.full.avg_tool_calls : "-"}</td></tr>`).join("");
+  $("#eval").innerHTML = `<div class="row"><h2>Harness 消融评测</h2><span class="spacer" style="flex:1"></span>
+      <span class="muted" style="font-size:12px">${esc(L.generated_at)} · ${esc(L.llm.provider)}/${esc(L.llm.model)} · ${L.n_queries} 条查询（${L.n_clarify} 条澄清类）· 素材库 ${L.library_size}</span>
+      ${INFO.llm.provider === "mock" ? '<button class="btn small" id="rerun">重新运行评测</button>' : ""}</div>
+    <div class="box" style="overflow:auto"><table><tr><th>变体</th>${cols.map(([, n]) => `<th>${n}</th>`).join("")}</tr>
+      ${V.map(v => `<tr><td><b>${esc(v.variant)}</b></td>${cols.map(([k]) => `<td class="${v.summary[k] === best[k] ? "best" : ""}">${fmtCell(k, v.summary[k])}</td>`).join("")}</tr>`).join("")}</table>
+      <p>加粗 = 该列最优。full：意图 + 自适应规划 + 混合检索 + 精排 + 评审 + skills；其余变体各去掉一个组件。Mock 模式 token 为估算值，延迟为本地实测（不含真实 LLM 网络耗时）。</p></div>
+    <div class="cards2">
+      <div class="box"><div class="seg" id="metric-seg" style="margin-bottom:10px">${Object.entries(METRICS).map(([k, v]) => `<button data-m="${k}" class="${k === EVAL_METRIC ? "on" : ""}">${v[3]}</button>`).join("")}</div>
+        <h3>${m[0]}</h3>
+        ${hbars(V.map(v => ({label: v.variant, v: v.summary[EVAL_METRIC]})), {max: m[1] ?? undefined, fmt: m[2], hl: r => r.label === "full"})}</div>
+      <div class="box"><h3>怎么读这些数字</h3><p style="font-size:13px;line-height:1.7">
+        • <b>no_critic</b>：违规率最高 —— 入库快检看不到画面/贴纸里的违规，靠评审节点的多模态深检 + 打回修正兜底。<br>
+        • <b>no_rerank</b>：相关性略高但 Value 更低 —— 精排本来就在用一点相关性换投放价值，只看相关性会误判它。<br>
+        • <b>single_agent</b>：没有结构化意图 / 规划 / 评审，一次检索直接交卷，召回和安全都最差。<br>
+        • <b>bm25 / vector / hybrid</b>：强过滤 + 小库下差距很小；库越大、查询越口语化，混合检索越有优势。<br>
+        • 迭代记录见下表与 docs/ITERATION_LOG.md：评测如何推翻直觉、驱动修改。</p></div>
+    </div>
+    <div class="box" style="overflow:auto"><h3>逐查询 nDCG@8 热力图</h3><table class="heat"><tr><th>查询</th>${V.map(v => `<th>${esc(v.variant)}</th>`).join("")}</tr>${qrows}</table>
+      <div class="legend">nDCG：${["--seq-100","--seq-300","--seq-500","--seq-700"].map((s, i) => `<span class="sw" style="background:var(${s})"></span>${["0.4","0.6","0.8","1.0"][i]}`).join(" ")} &nbsp; ⚠ = 含硬约束违规（悬停看原因）</div></div>
+    <div class="box" style="overflow:auto"><h3>数据驱动迭代记录（full 变体）</h3><table><tr><th>迭代</th><th>R@8</th><th>nDCG@8</th><th>Value@8</th><th>no_planner nDCG</th><th>平均工具调用</th></tr>${hist}</table>
+      <p>0 基线 → 1 缺失值≠负样本 → 2 MMR 阈值按相似度分布重设 → 3 RRF 累加（评测变差，已回滚）→ 3b 去掉相关形式（实验，只跑了 full）→ 4 自适应规划 + 新增 Value 指标 → 5 评审缺口只算合格候选 + 选取时遵守达人多样性 → 6 小搜索空间跳过规划 LLM 调用（即当前 latest）。</p></div>`;
+  $("#metric-seg").onclick = e => { const b = e.target.closest("[data-m]"); if (b) { EVAL_METRIC = b.dataset.m; renderEval(); } };
+  $("#rerun")?.addEventListener("click", async e => { e.target.disabled = true; e.target.textContent = "运行中…"; await loadEval(true); toast("评测已更新"); });
+}
+
+/* ---------- memory & metrics tab */
+async function loadMemory() {
+  const [mem, met] = await Promise.all([api("/api/memory"), api("/api/metrics")]);
+  const rows = Object.entries(met).filter(([k]) => /^(tool|llm|agent|guardrail)\./.test(k)).sort((a, b) => b[1].count - a[1].count);
+  const counters = Object.entries(met).filter(([k]) => !/^(tool|llm|agent|guardrail)\./.test(k) || /cache|invalid/.test(k));
+  const hits = met["retrieval.cache_hit"]?.count || 0, miss = met["retrieval.cache_miss"]?.count || 0;
+  $("#memory").innerHTML = `<h2>记忆 & 可观测性</h2>
+  <div class="cards2">
+    <div class="box"><div class="row"><h3 style="margin:0">长期记忆 · 广告主画像</h3><span style="flex:1"></span><button class="btn small" id="mem-reset">清空</button></div>
+      <pre class="mono" style="white-space:pre-wrap;background:var(--surface-2);padding:8px;border-radius:6px;margin:8px 0">${esc(mem.summary)}</pre>
+      <div class="kv"><span class="chip">点赞 ${mem.liked.length}</span><span class="chip">点踩 ${mem.disliked.length}</span><span class="chip">屏蔽达人 ${mem.blocked_creators.length}</span></div>
+      <p>写入策略：只有用户的显式反馈才写入长期记忆（不把模型的推测写进去，避免记忆污染）。读取：摘要注入 prompt（软偏好）、精排加分（liked 达人/形式）、屏蔽名单在工具层强制生效（硬约束）。</p></div>
+    <div class="box"><h3>短期记忆 · 多轮追问</h3><p style="font-size:13px;line-height:1.7">同一会话里说「再来几个」「只要英国的」「粉丝少一点」：意图模块拿到上一轮 brief 做增量修改（intent_type=refine），Harness 把已展示过的素材 id 强制注入检索的 exclude_ids，模型不需要记住它们。</p>
+      <h3 style="margin-top:12px">检索缓存</h3>${hbars([{label: "命中", v: hits}, {label: "未命中", v: miss}], {fmt: v => v})}<p>同一会话 / 多个评测变体里重复的子查询直接命中进程内 LRU。</p></div>
+  </div>
+  <div class="box" style="overflow:auto"><h3>运行时指标（进程内聚合，Trace span 自动上报）</h3>
+    <table><tr><th>span</th><th>次数</th><th>错误</th><th>P50 ms</th><th>P95 ms</th></tr>${rows.map(([k, v]) => `<tr><td class="mono">${esc(k)}</td><td>${v.count}</td><td>${v.errors}</td><td>${v.p50_ms ?? "-"}</td><td>${v.p95_ms ?? "-"}</td></tr>`).join("") || '<tr><td colspan="5" class="faint">先去搜索页跑一次</td></tr>'}</table>
+    <p>每次运行的完整 trace（嵌套 span + 事件）保存在 data/traces/&lt;run_id&gt;.json，可导出为 OpenTelemetry 接 Jaeger / Tempo。</p></div>`;
+  $("#mem-reset").onclick = async () => { await api("/api/memory/reset", {method:"POST"}); toast("长期记忆已清空"); loadMemory(); };
+}
+
+/* ---------- architecture tab */
+function renderArch() {
+  if ($("#arch").dataset.done) return; $("#arch").dataset.done = 1;
+  $("#arch").innerHTML = `<h2>系统架构</h2>
+  <div class="box"><h3>离线：原生内容挖掘链路</h3><div class="flow">${["原始视频","预过滤","SimHash 去重","多模态感知<br><small>抽帧·ASR·OCR·VLM</small>","标签抽取<br><small>规则 / LLM</small>","品牌安全快检","投放价值打分","素材库 + 索引<br><small>BM25 + 向量</small>"].map((s, i) => `${i ? '<span class="a">→</span>' : ""}<span class="n">${s}</span>`).join("")}</div></div>
+  <div class="box"><h3>在线：Agentic Content 搜索框架</h3><div class="arch">
+    <div class="stage"><b>① 意图理解</b><small>LLM 结构化输出 SearchBrief（JSON Schema 约束枚举）<br>Harness 归一化校验<br>多轮追问增量修改<br>失败降级规则解析<br>信息不足 → 澄清</small></div>
+    <div class="stage"><b>② 任务规划</b><small>搜索空间探测（mask 计数）<br>自适应子查询分解<br>推荐 Skills</small></div>
+    <div class="stage"><b>③ ReAct 检索 Agent</b><small>并行工具调用<br>工作集在上下文之外（指针模式）<br>写入时压缩工具结果<br>上下文预算 → 摘要新 episode<br>步数上限 / 未提交提醒</small></div>
+    <div class="stage"><b>④ 评审</b><small>代码硬校验：多模态深检、市场、粉丝、去重、同达人<br>LLM 软评审：相关性 0/1/2<br>结构化反馈 append-only 打回</small></div>
+    <div class="stage"><b>⑤ 汇总</b><small>兜底剔除违规<br>写会话记忆<br>成本 / 延迟 / token 统计</small></div></div>
+    <p>工具集：search_creatives · get_creative_detail · get_creator_profile · check_brand_safety · analyze_trends · rerank_candidates · load_skill · submit_results（统一的校验 / 超时 / 重试 / 缓存 / 追踪 / 结果截断）。</p></div>
+  <div class="box" style="overflow:auto"><h3>能力点 ↔ 本项目实现</h3><table>
+    <tr><th>能力点</th><th style="text-align:left">在哪里看</th></tr>
+    ${[["原生内容挖掘（LLM / 多模态）","⛏ 内容挖掘页 · adagent/mining/*（级联漏斗、SimHash、标签抽取、品牌安全、打分卡）"],
+       ["Agentic 搜索：意图 / 规划 / 工具 / 检索 / 筛选","🔍 搜索页的执行轨迹 · adagent/agent/*（StateGraph、ReAct、critic）"],
+       ["Tools / Skills 建设","adagent/tools/catalog.py · adagent/skills/*.md（按需加载）"],
+       ["Harness 与评测体系","📊 评测看板 · adagent/harness/*（消融、分级标签、nDCG、违规率、LLM-as-judge）"],
+       ["性能 / 稳定性 / 可观测性","🧠 页的指标 · tracing.py、工具超时重试缓存、降级、并发"],
+       ["ReAct / Multi-Agent / Context Engineering / Memory","docs/LEARNING_GUIDE.md 对应章节，每个概念都指向代码位置"],
+       ["搜索 / 推荐 / RAG 经验","BM25 + 向量 + RRF、MMR、多信号精排、文档扩展"]].map(([a, b]) => `<tr><td>${a}</td><td style="text-align:left;white-space:normal">${b}</td></tr>`).join("")}</table></div>`;
+}
+
+init().catch(err => { document.body.insertAdjacentHTML("afterbegin", `<div style="background:var(--bad-soft);color:var(--bad);padding:8px 20px">初始化失败：${esc(err.message)}</div>`); });
+</script>
+</body>
+</html>

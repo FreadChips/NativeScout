@@ -1,0 +1,28 @@
+{"id": "q01", "query": "帮我找美国达人的护肤精华开箱或测评视频，产品露出要明显", "criteria": {"product": "serum", "formats": ["unboxing", "review"], "regions": ["US"], "product_visible": true}, "expect_clarification": false, "lang": "zh"}
+{"id": "q02", "query": "Authentic camping tent setup tutorials from US or UK outdoor creators with 50k-500k followers", "criteria": {"product": "camping_tent", "formats": ["tutorial"], "regions": ["US", "UK"], "min_followers": 50000, "max_followers": 500000}, "expect_clarification": false, "lang": "en"}
+{"id": "q03", "query": "东南亚市场的弹力带健身教程，适合投放", "criteria": {"product": "resistance_bands", "formats": ["tutorial"], "regions": ["SG", "PH", "MY", "ID", "TH", "VN"]}, "expect_clarification": false, "lang": "zh"}
+{"id": "q04", "query": "无线耳机的对比测评，粉丝10万以上的科技达人", "criteria": {"product": "wireless_earbuds", "formats": ["comparison", "review"], "min_followers": 100000}, "expect_clarification": false, "lang": "zh"}
+{"id": "q05", "query": "猫玩具的搞笑短剧内容", "criteria": {"product": "cat_toy", "formats": ["skit"]}, "expect_clarification": false, "lang": "zh"}
+{"id": "q06", "query": "air fryer recipe videos for the UK market", "criteria": {"product": "air_fryer", "formats": ["recipe"], "regions": ["UK"]}, "expect_clarification": false, "lang": "en"}
+{"id": "q07", "query": "GRWM makeup videos featuring foundation, must be brand safe, no medical claims", "criteria": {"product": "foundation", "formats": ["grwm"]}, "expect_clarification": false, "lang": "en"}
+{"id": "q08", "query": "扫地机器人前后对比效果的视频", "criteria": {"product": "robot_vacuum", "formats": ["before_after"]}, "expect_clarification": false, "lang": "zh"}
+{"id": "q09", "query": "找一些日本的机械键盘ASMR视频", "criteria": {"product": "mechanical_keyboard", "formats": ["asmr"], "regions": ["JP"]}, "expect_clarification": false, "lang": "zh"}
+{"id": "q10", "query": "sneaker haul or unboxing from mid-tier fashion creators under 300k followers", "criteria": {"product": "sneakers", "formats": ["haul", "unboxing"], "min_followers": 50000, "max_followers": 300000}, "expect_clarification": false, "lang": "en"}
+{"id": "q11", "query": "防晒霜的真实测评，欧美地区", "criteria": {"product": "sunscreen", "formats": ["review"], "regions": ["US", "UK", "CA", "DE", "FR"]}, "expect_clarification": false, "lang": "zh"}
+{"id": "q12", "query": "狗粮测评，要有明确的购买引导", "criteria": {"product": "dog_food", "formats": ["review"], "has_cta": true}, "expect_clarification": false, "lang": "zh"}
+{"id": "q13", "query": "protein powder before and after transformation videos", "criteria": {"product": "protein_powder", "formats": ["before_after"]}, "expect_clarification": false, "lang": "en"}
+{"id": "q14", "query": "露营徒步背包的开箱，澳洲达人", "criteria": {"product": "hiking_backpack", "formats": ["unboxing"], "regions": ["AU"]}, "expect_clarification": false, "lang": "zh"}
+{"id": "q15", "query": "coffee review videos from Southeast Asia", "criteria": {"product": "coffee", "formats": ["review"], "regions": ["SG", "PH", "MY", "ID", "TH", "VN"]}, "expect_clarification": false, "lang": "en"}
+{"id": "q16", "query": "智能手表的使用教程，美国或加拿大", "criteria": {"product": "smartwatch", "formats": ["tutorial"], "regions": ["US", "CA"]}, "expect_clarification": false, "lang": "zh"}
+{"id": "q17", "query": "yoga mat reviews by small creators under 50k followers", "criteria": {"product": "yoga_mat", "formats": ["review"], "max_followers": 50000}, "expect_clarification": false, "lang": "en"}
+{"id": "q18", "query": "口红 GRWM 内容，面向巴西或墨西哥", "criteria": {"product": "lipstick", "formats": ["grwm"], "regions": ["BR", "MX"]}, "expect_clarification": false, "lang": "zh"}
+{"id": "q19", "query": "LED strip lights room transformation videos", "criteria": {"product": "led_strip_lights", "formats": ["before_after"]}, "expect_clarification": false, "lang": "en"}
+{"id": "q20", "query": "游戏耳机开箱，粉丝50万以上的头部达人", "criteria": {"product": "gaming_headset", "formats": ["unboxing"], "min_followers": 500000}, "expect_clarification": false, "lang": "zh"}
+{"id": "q21", "query": "scented candle ASMR or aesthetic vlog content", "criteria": {"product": "scented_candle", "formats": ["asmr", "vlog"]}, "expect_clarification": false, "lang": "en"}
+{"id": "q22", "query": "泡面吃播测评，泰国或越南", "criteria": {"product": "instant_noodles", "formats": ["review"], "regions": ["TH", "VN"]}, "expect_clarification": false, "lang": "zh"}
+{"id": "q23", "query": "denim jacket GRWM or haul videos from European creators", "criteria": {"product": "denim_jacket", "formats": ["grwm", "haul"], "regions": ["UK", "DE", "FR"]}, "expect_clarification": false, "lang": "en"}
+{"id": "q24", "query": "宠物梳毛刷的前后对比，猫狗都可以", "criteria": {"product": "pet_grooming_brush", "formats": ["before_after"]}, "expect_clarification": false, "lang": "zh"}
+{"id": "q25", "query": "power bank comparison videos", "criteria": {"product": "power_bank", "formats": ["comparison"]}, "expect_clarification": false, "lang": "en"}
+{"id": "q26", "query": "适合夏天投放的连衣裙内容，美国，产品露出明显", "criteria": {"product": "summer_dress", "regions": ["US"], "product_visible": true}, "expect_clarification": false, "lang": "zh"}
+{"id": "q27", "query": "帮我找点好视频", "criteria": null, "expect_clarification": true, "lang": "zh"}
+{"id": "q28", "query": "I need some content for my campaign", "criteria": null, "expect_clarification": true, "lang": "en"}
